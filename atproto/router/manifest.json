@@ -1,7 +1,7 @@
 {
   "schema": "atproto-router-package/1",
   "tests": {
-    "router": 9,
+    "router": 10,
     "spotify": 2,
     "status": "pass"
   },
@@ -16,11 +16,30 @@
     "Blue": 4,
     "Ein": 61
   },
+  "excludedFiles": [
+    "atproto-router.zip",
+    "deploy.py",
+    "deploy_update.py",
+    "get_quote.py",
+    "imd-capabilities.json",
+    "imd-chain-check-response-v2.json",
+    "imd-chain-check-response.json",
+    "imd-check-response.json",
+    "imd-quote-response.json",
+    "imd-review-chain-request-v2.json",
+    "imd-review-chain-request.json",
+    "imd-review-request.json",
+    "imd-skills.json",
+    "manifest.json",
+    "qa/public-router.zip",
+    "qa/review-public-router.zip",
+    "qa-red-01.log"
+  ],
   "files": [
     {
       "path": "README.md",
-      "bytes": 5044,
-      "sha256": "83ec159660f936da807bf1dac607552178ab83febf40216fd502899426d6567d"
+      "bytes": 5474,
+      "sha256": "58cc50ab07a4622348c7d113a37a4c95de359dc906fd261db1454aa72b5256c8"
     },
     {
       "path": "build_cuts.py",
@@ -53,19 +72,14 @@
       "sha256": "67d0400073e08f988546ff16fb17e0e49878f62c6ef17fdc0b70acf588fdc035"
     },
     {
-      "path": "deploy.py",
-      "bytes": 890,
-      "sha256": "c48642227f0257d401406bcf81317670d29973edeb760710d501fb5b52d0c063"
-    },
-    {
       "path": "listige-candidates.json",
       "bytes": 135470,
       "sha256": "85d805455776848396bbdbd0dbe5f945dc880c4121ebd1fb5b16943a12fe85e3"
     },
     {
       "path": "package.py",
-      "bytes": 1181,
-      "sha256": "69dfd3560fd6b408fda51334d68670d035a41c0e1096f4c0f91ebb355e435fab"
+      "bytes": 1545,
+      "sha256": "be84b38b582f130b5c2830f7cfe376ad41f0f6f4b1a1550f7ed52a8f7e7a1d53"
     },
     {
       "path": "plans/full-house-cee-post.json",
@@ -84,8 +98,8 @@
     },
     {
       "path": "router.py",
-      "bytes": 10688,
-      "sha256": "2b9c6a185f9d203e38d61680122bc82ac18fb1d687ff67124cff4f7cb9c6225f"
+      "bytes": 10676,
+      "sha256": "165b98056b45324301cd7b007192f2f63320af7366b27f122c583faeebb739da"
     },
     {
       "path": "sources/24qNvIblain0fxZZNqspzw.html",
@@ -124,8 +138,8 @@
     },
     {
       "path": "test_router.py",
-      "bytes": 9395,
-      "sha256": "1a99c7d6054e3eca77c9f7e3286d0c0a1dc45605292a16c523378af7572b516f"
+      "bytes": 11043,
+      "sha256": "83716decb6627159d28bd10a9f13e9d4dda5354fb1fa981429dece2d5b766135"
     },
     {
       "path": "test_spotify_adapter.py",

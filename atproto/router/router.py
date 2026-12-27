@@ -87,9 +87,9 @@ def apply_plan(plan,session):
   if existing.get('value')!=plan['record']:raise RuntimeError('target record differs; refusing overwrite')
   return {'schema':'atproto-receipt/1','status':'already-current','verified':True,'uri':existing['uri'],'cid':existing['cid'],'planSha256':claimed,'source':plan['source']}
  if status!=404:raise RuntimeError('getRecord refused with HTTP '+str(status))
- body={'repo':did,'collection':target['collection'],'rkey':target['rkey'],'record':plan['record'],'swapRecord':None}
- status,written=xrpc(service,'com.atproto.repo.putRecord',token=token,body=body)
- if status!=200 or not written.get('uri') or not written.get('cid'):raise RuntimeError('putRecord failed with HTTP '+str(status))
+ body={'repo':did,'collection':target['collection'],'rkey':target['rkey'],'record':plan['record']}
+ status,written=xrpc(service,'com.atproto.repo.createRecord',token=token,body=body)
+ if status!=200 or not written.get('uri') or not written.get('cid'):raise RuntimeError('createRecord failed with HTTP '+str(status))
  status,readback=xrpc(service,'com.atproto.repo.getRecord',token=token,params=params)
  if status!=200 or readback.get('value')!=plan['record'] or readback.get('uri')!=written['uri'] or readback.get('cid')!=written['cid']:raise RuntimeError('write readback did not match plan')
  return {'schema':'atproto-receipt/1','status':'written','verified':True,'uri':written['uri'],'cid':written['cid'],'planSha256':claimed,'source':plan['source']}

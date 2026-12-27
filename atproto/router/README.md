@@ -9,12 +9,12 @@ public artifact + sha256
   → atproto-route/1 plan
   → validate (no network write)
   → holder session
-  → com.atproto.repo.putRecord + swapRecord:null
+  → com.atproto.repo.createRecord (create-only)
   → com.atproto.repo.getRecord
   → atproto-receipt/1
 ```
 
-`apply` is idempotent for an unchanged record: a second call returns `already-current` without another write. A different record at the same rkey is refused. Credential-bearing calls require HTTPS (loopback HTTP only for tests), and XRPC redirects are never followed. No scheduler, auto-post, bulk submission or overwrite is built in.
+`apply` is idempotent for an unchanged record: a second call returns `already-current` without another write. A different record at the same rkey is refused. First writes use create-only `createRecord`, so a record landing between the pre-check and creation is not overwritten. Credential-bearing calls require HTTPS (loopback HTTP only for tests), and XRPC redirects are never followed. No scheduler, auto-post, bulk submission or overwrite is built in.
 
 ## Use
 
@@ -90,15 +90,17 @@ No Spotify audio is downloaded or rehosted. Spotify URLs and public metadata are
 ## Verification
 
 ```sh
-python3 -B test_router.py          # 9 tests
+python3 -B test_router.py          # 10 tests
 python3 -B test_spotify_adapter.py # 2 tests
 python3 -B build_cuts.py
 ```
 
-Covered: UTF-8 link/mention facets, plan hashes, typed records, authenticated put/readback against a local fake PDS, no duplicate write on retry, token-free receipts/output, 0600 login file, CLI plan/validate/read, redirect refusal, HTTPS-only credentials, four supplied playlist cuts and the >8-minute exclusion. A real anonymous read of the public FAE Firehouse profile succeeded and is retained at `qa/live-profile.json`.
+These are standard-library `unittest` suites; no pytest installation is required.
+
+Covered: UTF-8 link/mention facets, plan hashes, typed records, authenticated create/readback against a local fake PDS, create-race refusal, no duplicate write on retry, token-free receipts/output, 0600 login file, CLI plan/validate/read, redirect refusal, HTTPS-only credentials, four supplied playlist cuts and the >8-minute exclusion. A real anonymous read of the public FAE Firehouse profile succeeded and is retained at `qa/live-profile.json`.
 
 ## Licence gate
 
-No `LICENSE` file has been applied. Repo placement should wait for the owner's exact licence scope; the code being publicly readable is not itself an open-source grant.
+No standalone `LICENSE` file is applied. Mimi adopted the work as `ein-stack/atproto/router/`, a module under the canonical stack's existing licence decision rather than a separate repository grant ([placement](https://github.com/LaughingEth/ein-stack/blob/main/atproto/router/PLACEMENT.md)). Do not infer a separate standalone licence from this ZIP's public readability.
 
 **Not performed:** live holder login, live record write, overwrite, scheduled posting, Listige submission or acceptance claim.
