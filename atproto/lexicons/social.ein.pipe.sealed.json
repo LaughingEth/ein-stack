@@ -1,0 +1,40 @@
+{
+  "lexicon": 1,
+  "id": "social.ein.pipe.sealed",
+  "description": "Pointer for a sealed (EIN-wrapped) message. The plaintext never appears on the PDS or the firehose; only the address of an EIN-wrapped blob does. Recipients fetch the blob from any DHT/IPFS peer and unwrap it with their own key.",
+  "defs": {
+    "main": {
+      "type": "record",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["to", "alg", "blobRef", "createdAt"],
+        "properties": {
+          "to": {
+            "type": "string",
+            "format": "did",
+            "description": "Recipient DID. One recipient per record; group sends are one record each."
+          },
+          "from": {
+            "type": "string",
+            "format": "did",
+            "description": "Sender DID. Omit for sealed sender (the wrap carries it)."
+          },
+          "alg": {
+            "type": "string",
+            "const": "ein-wrap/1",
+            "description": "Only EIN-wrapped cryptography is permitted. No ad-hoc schemes."
+          },
+          "blobRef": {
+            "type": "string",
+            "description": "Content address of the wrapped blob, e.g. einh1_<hash> or an IPFS CID. This is the only wire reference to the ciphertext."
+          },
+          "size": {"type": "integer", "minimum": 0},
+          "kind": {"type": "string", "enum": ["text", "file", "note"]},
+          "thread": {"type": "string", "description": "Opaque thread id, itself a hash. Never a subject line."},
+          "createdAt": {"type": "string", "format": "datetime"}
+        }
+      }
+    }
+  }
+}
