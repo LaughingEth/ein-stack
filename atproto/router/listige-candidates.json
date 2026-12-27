@@ -1,0 +1,4347 @@
+{
+  "schema": "listige-candidate-queue/1",
+  "status": "no posts created",
+  "rules": "Basic playability/type/duration only; current-playlist artist and recent-history checks remain",
+  "items": [
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 1,
+      "track": {
+        "position": 1,
+        "title": "You Can Call Me Al",
+        "artists": "Paul Simon",
+        "spotify_track_id": "75wFI2uZqghZV2UjfKXiA0",
+        "spotify_uri": "spotify:track:75wFI2uZqghZV2UjfKXiA0",
+        "spotify_url": "https://open.spotify.com/track/75wFI2uZqghZV2UjfKXiA0",
+        "duration_ms": 280586,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 2,
+      "track": {
+        "position": 2,
+        "title": "It Feels Good To Write A Song",
+        "artists": "Vulfmon, Antwaun Stanley, Jacob Jeffries",
+        "spotify_track_id": "7KGSsbQK9CXptKZqOwoJ39",
+        "spotify_uri": "spotify:track:7KGSsbQK9CXptKZqOwoJ39",
+        "spotify_url": "https://open.spotify.com/track/7KGSsbQK9CXptKZqOwoJ39",
+        "duration_ms": 178145,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 3,
+      "track": {
+        "position": 3,
+        "title": "1612",
+        "artists": "Vulfpeck",
+        "spotify_track_id": "2h7tTDVfZK8YEAOroBJJ2i",
+        "spotify_uri": "spotify:track:2h7tTDVfZK8YEAOroBJJ2i",
+        "spotify_url": "https://open.spotify.com/track/2h7tTDVfZK8YEAOroBJJ2i",
+        "duration_ms": 199639,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 4,
+      "track": {
+        "position": 4,
+        "title": "Pop Goes The World - Re-Record",
+        "artists": "Men Without Hats",
+        "spotify_track_id": "5bO9BtgCnDc27XUM3T4m91",
+        "spotify_uri": "spotify:track:5bO9BtgCnDc27XUM3T4m91",
+        "spotify_url": "https://open.spotify.com/track/5bO9BtgCnDc27XUM3T4m91",
+        "duration_ms": 232624,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 5,
+      "track": {
+        "position": 5,
+        "title": "Come On Up To The House",
+        "artists": "Tom Waits",
+        "spotify_track_id": "7zhbOCrOKbncbqKvSwQx9R",
+        "spotify_uri": "spotify:track:7zhbOCrOKbncbqKvSwQx9R",
+        "spotify_url": "https://open.spotify.com/track/7zhbOCrOKbncbqKvSwQx9R",
+        "duration_ms": 276920,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 6,
+      "track": {
+        "position": 6,
+        "title": "Step Right Up",
+        "artists": "Tom Waits",
+        "spotify_track_id": "2w78IVFn0nad1tcG5RHyTx",
+        "spotify_uri": "spotify:track:2w78IVFn0nad1tcG5RHyTx",
+        "spotify_url": "https://open.spotify.com/track/2w78IVFn0nad1tcG5RHyTx",
+        "duration_ms": 343066,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 7,
+      "track": {
+        "position": 7,
+        "title": "Walking Spanish - 2023 Remaster",
+        "artists": "Tom Waits",
+        "spotify_track_id": "1OYstLDx4aCQQV19ZzNmBt",
+        "spotify_uri": "spotify:track:1OYstLDx4aCQQV19ZzNmBt",
+        "spotify_url": "https://open.spotify.com/track/1OYstLDx4aCQQV19ZzNmBt",
+        "duration_ms": 186440,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 8,
+      "track": {
+        "position": 8,
+        "title": "Alice",
+        "artists": "Tom Waits",
+        "spotify_track_id": "6flhPfJHRcQ1jiXojPen9J",
+        "spotify_uri": "spotify:track:6flhPfJHRcQ1jiXojPen9J",
+        "spotify_url": "https://open.spotify.com/track/6flhPfJHRcQ1jiXojPen9J",
+        "duration_ms": 268613,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 9,
+      "track": {
+        "position": 9,
+        "title": "2026",
+        "artists": "Ö, Nömak, A. G. Cook",
+        "spotify_track_id": "0H03dWs6Z1RkvDsbmmuDFl",
+        "spotify_uri": "spotify:track:0H03dWs6Z1RkvDsbmmuDFl",
+        "spotify_url": "https://open.spotify.com/track/0H03dWs6Z1RkvDsbmmuDFl",
+        "duration_ms": 296834,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Aleph",
+      "playlist_id": "3R1MlouOEjTtW2c4k5sWcn",
+      "position": 10,
+      "track": {
+        "position": 10,
+        "title": "Fuck My Computer",
+        "artists": "Ninajirachi",
+        "spotify_track_id": "5ZbztTcvj6QWWbeYsL4GTa",
+        "spotify_uri": "spotify:track:5ZbztTcvj6QWWbeYsL4GTa",
+        "spotify_url": "https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa",
+        "duration_ms": 190577,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 1,
+      "track": {
+        "position": 1,
+        "title": "2026",
+        "artists": "Ö, Nömak, A. G. Cook",
+        "spotify_track_id": "0H03dWs6Z1RkvDsbmmuDFl",
+        "spotify_uri": "spotify:track:0H03dWs6Z1RkvDsbmmuDFl",
+        "spotify_url": "https://open.spotify.com/track/0H03dWs6Z1RkvDsbmmuDFl",
+        "duration_ms": 296834,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 2,
+      "track": {
+        "position": 2,
+        "title": "harvest sky",
+        "artists": "Oklou, underscores",
+        "spotify_track_id": "3M8bJdRfYj1S5iKZIgwAnH",
+        "spotify_uri": "spotify:track:3M8bJdRfYj1S5iKZIgwAnH",
+        "spotify_url": "https://open.spotify.com/track/3M8bJdRfYj1S5iKZIgwAnH",
+        "duration_ms": 233896,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 3,
+      "track": {
+        "position": 3,
+        "title": "Fuck My Computer",
+        "artists": "Ninajirachi",
+        "spotify_track_id": "5ZbztTcvj6QWWbeYsL4GTa",
+        "spotify_uri": "spotify:track:5ZbztTcvj6QWWbeYsL4GTa",
+        "spotify_url": "https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa",
+        "duration_ms": 190577,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 4,
+      "track": {
+        "position": 4,
+        "title": "Xcxoplex (with Charli XCX)",
+        "artists": "A. G. Cook, Charli xcx",
+        "spotify_track_id": "3Qtc8RGzuzbDGBpZ3tya7s",
+        "spotify_uri": "spotify:track:3Qtc8RGzuzbDGBpZ3tya7s",
+        "spotify_url": "https://open.spotify.com/track/3Qtc8RGzuzbDGBpZ3tya7s",
+        "duration_ms": 141866,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 5,
+      "track": {
+        "position": 5,
+        "title": "Lost Everything",
+        "artists": "Thy Slaughter, A. G. Cook, Finn Keane",
+        "spotify_track_id": "0kFGH275MvfErxZlYn7pqJ",
+        "spotify_uri": "spotify:track:0kFGH275MvfErxZlYn7pqJ",
+        "spotify_url": "https://open.spotify.com/track/0kFGH275MvfErxZlYn7pqJ",
+        "duration_ms": 241368,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 6,
+      "track": {
+        "position": 6,
+        "title": "Le Pain qui chante",
+        "artists": "Vulfmon, Jacob Jeffries",
+        "spotify_track_id": "3TwkpMVVVLYwV7sVlpsyOC",
+        "spotify_uri": "spotify:track:3TwkpMVVVLYwV7sVlpsyOC",
+        "spotify_url": "https://open.spotify.com/track/3TwkpMVVVLYwV7sVlpsyOC",
+        "duration_ms": 160009,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 7,
+      "track": {
+        "position": 7,
+        "title": "Empty.OS",
+        "artists": "Ö, Nömak",
+        "spotify_track_id": "0y47k0dGOyOzX1IqeTUwf0",
+        "spotify_uri": "spotify:track:0y47k0dGOyOzX1IqeTUwf0",
+        "spotify_url": "https://open.spotify.com/track/0y47k0dGOyOzX1IqeTUwf0",
+        "duration_ms": 180689,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 8,
+      "track": {
+        "position": 8,
+        "title": "L'eau Claire",
+        "artists": "Ö, Nömak, Régina Demina",
+        "spotify_track_id": "64LrzbIpeD9R5nsuMYUkPk",
+        "spotify_uri": "spotify:track:64LrzbIpeD9R5nsuMYUkPk",
+        "spotify_url": "https://open.spotify.com/track/64LrzbIpeD9R5nsuMYUkPk",
+        "duration_ms": 136774,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 9,
+      "track": {
+        "position": 9,
+        "title": "Valk",
+        "artists": "Vulfmon",
+        "spotify_track_id": "7KBtiFXoEhrJKAT7RSBSLQ",
+        "spotify_uri": "spotify:track:7KBtiFXoEhrJKAT7RSBSLQ",
+        "spotify_url": "https://open.spotify.com/track/7KBtiFXoEhrJKAT7RSBSLQ",
+        "duration_ms": 169142,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 10,
+      "track": {
+        "position": 10,
+        "title": "Rye Lane Shuffle",
+        "artists": "Moses Boyd",
+        "spotify_track_id": "2LCxMkWQ8DGL4VJwZSgLAB",
+        "spotify_uri": "spotify:track:2LCxMkWQ8DGL4VJwZSgLAB",
+        "spotify_url": "https://open.spotify.com/track/2LCxMkWQ8DGL4VJwZSgLAB",
+        "duration_ms": 266226,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 11,
+      "track": {
+        "position": 11,
+        "title": "Corn Does Grow",
+        "artists": "Theo Katzman, 10 Good Songs",
+        "spotify_track_id": "3pc7Pgoetgnttp6dyIu9US",
+        "spotify_uri": "spotify:track:3pc7Pgoetgnttp6dyIu9US",
+        "spotify_url": "https://open.spotify.com/track/3pc7Pgoetgnttp6dyIu9US",
+        "duration_ms": 225159,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 12,
+      "track": {
+        "position": 12,
+        "title": "Hit The Target - Vulfmix",
+        "artists": "Vulfmon, Eddie Barbash",
+        "spotify_track_id": "5wF7piC4tozNAtDTdOPQHG",
+        "spotify_uri": "spotify:track:5wF7piC4tozNAtDTdOPQHG",
+        "spotify_url": "https://open.spotify.com/track/5wF7piC4tozNAtDTdOPQHG",
+        "duration_ms": 168477,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 13,
+      "track": {
+        "position": 13,
+        "title": "Banc de poissons",
+        "artists": "Vulfmon, Jacob Jeffries",
+        "spotify_track_id": "7tOXbkBxEfy9fkXb8SqnER",
+        "spotify_uri": "spotify:track:7tOXbkBxEfy9fkXb8SqnER",
+        "spotify_url": "https://open.spotify.com/track/7tOXbkBxEfy9fkXb8SqnER",
+        "duration_ms": 159708,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 14,
+      "track": {
+        "position": 14,
+        "title": "I Can’t Party",
+        "artists": "Vulfmon",
+        "spotify_track_id": "2om87zUjvUhR1unHdqLo1Z",
+        "spotify_uri": "spotify:track:2om87zUjvUhR1unHdqLo1Z",
+        "spotify_url": "https://open.spotify.com/track/2om87zUjvUhR1unHdqLo1Z",
+        "duration_ms": 145003,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 15,
+      "track": {
+        "position": 15,
+        "title": "Alone Again, Naturally",
+        "artists": "Vulfmon, Monica Martin, MAE.SUN",
+        "spotify_track_id": "4zmJW5SgjcZx04xxJx5UBg",
+        "spotify_uri": "spotify:track:4zmJW5SgjcZx04xxJx5UBg",
+        "spotify_url": "https://open.spotify.com/track/4zmJW5SgjcZx04xxJx5UBg",
+        "duration_ms": 211672,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 16,
+      "track": {
+        "position": 16,
+        "title": "Sleep For Days",
+        "artists": "Vulfmon, Jackie Evans",
+        "spotify_track_id": "7qZFmspvz32Iy8R3RqGtet",
+        "spotify_uri": "spotify:track:7qZFmspvz32Iy8R3RqGtet",
+        "spotify_url": "https://open.spotify.com/track/7qZFmspvz32Iy8R3RqGtet",
+        "duration_ms": 173562,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 17,
+      "track": {
+        "position": 17,
+        "title": "End of the World",
+        "artists": "Jackie Evans, Vulfmon",
+        "spotify_track_id": "46w3fWpCpKKyutQurKgs9X",
+        "spotify_uri": "spotify:track:46w3fWpCpKKyutQurKgs9X",
+        "spotify_url": "https://open.spotify.com/track/46w3fWpCpKKyutQurKgs9X",
+        "duration_ms": 151129,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 18,
+      "track": {
+        "position": 18,
+        "title": "Continuum 1",
+        "artists": "Nala Sinephro",
+        "spotify_track_id": "2HwPbhzKbOT0Tfa5QAXSER",
+        "spotify_uri": "spotify:track:2HwPbhzKbOT0Tfa5QAXSER",
+        "spotify_url": "https://open.spotify.com/track/2HwPbhzKbOT0Tfa5QAXSER",
+        "duration_ms": 433750,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 19,
+      "track": {
+        "position": 19,
+        "title": "My Queen Is Ada Eastman",
+        "artists": "Sons Of Kemet, Joshua Idehen",
+        "spotify_track_id": "2iRy66b9oGfv2hg48EeaTt",
+        "spotify_uri": "spotify:track:2iRy66b9oGfv2hg48EeaTt",
+        "spotify_url": "https://open.spotify.com/track/2iRy66b9oGfv2hg48EeaTt",
+        "duration_ms": 399733,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 20,
+      "track": {
+        "position": 20,
+        "title": "Times",
+        "artists": "Cecile Believe",
+        "spotify_track_id": "1NQzOaT0H2htv6u6V4RPmm",
+        "spotify_uri": "spotify:track:1NQzOaT0H2htv6u6V4RPmm",
+        "spotify_url": "https://open.spotify.com/track/1NQzOaT0H2htv6u6V4RPmm",
+        "duration_ms": 224189,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 21,
+      "track": {
+        "position": 21,
+        "title": "Show Me What",
+        "artists": "A. G. Cook, Cecile Believe",
+        "spotify_track_id": "0qJtV82bKOgB2kvfa8IrZp",
+        "spotify_uri": "spotify:track:0qJtV82bKOgB2kvfa8IrZp",
+        "spotify_url": "https://open.spotify.com/track/0qJtV82bKOgB2kvfa8IrZp",
+        "duration_ms": 169500,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 22,
+      "track": {
+        "position": 22,
+        "title": "Rapture in Blue",
+        "artists": "Daniel Avery, Cecile Believe",
+        "spotify_track_id": "4KNCz6CEgAdB4pB6T1btnm",
+        "spotify_uri": "spotify:track:4KNCz6CEgAdB4pB6T1btnm",
+        "spotify_url": "https://open.spotify.com/track/4KNCz6CEgAdB4pB6T1btnm",
+        "duration_ms": 253038,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 23,
+      "track": {
+        "position": 23,
+        "title": "viscus",
+        "artists": "Oklou, FKA twigs",
+        "spotify_track_id": "0HMmlJFPzK9YEP17mVmBHV",
+        "spotify_uri": "spotify:track:0HMmlJFPzK9YEP17mVmBHV",
+        "spotify_url": "https://open.spotify.com/track/0HMmlJFPzK9YEP17mVmBHV",
+        "duration_ms": 220534,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 24,
+      "track": {
+        "position": 24,
+        "title": "My Queen Is Doreen Lawrence",
+        "artists": "Sons Of Kemet, Joshua Idehen",
+        "spotify_track_id": "5PLkuXQ7PUEOR7sf2Ua8ws",
+        "spotify_uri": "spotify:track:5PLkuXQ7PUEOR7sf2Ua8ws",
+        "spotify_url": "https://open.spotify.com/track/5PLkuXQ7PUEOR7sf2Ua8ws",
+        "duration_ms": 408186,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 25,
+      "track": {
+        "position": 25,
+        "title": "Silver",
+        "artists": "A. G. Cook",
+        "spotify_track_id": "7jckam3u2rKAPqwscTcBY1",
+        "spotify_uri": "spotify:track:7jckam3u2rKAPqwscTcBY1",
+        "spotify_url": "https://open.spotify.com/track/7jckam3u2rKAPqwscTcBY1",
+        "duration_ms": 122526,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 26,
+      "track": {
+        "position": 26,
+        "title": "Fuji or a Trek",
+        "artists": "FORAGER",
+        "spotify_track_id": "6QiAh7atW5ax1EPQHiPfre",
+        "spotify_uri": "spotify:track:6QiAh7atW5ax1EPQHiPfre",
+        "spotify_url": "https://open.spotify.com/track/6QiAh7atW5ax1EPQHiPfre",
+        "duration_ms": 267334,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 27,
+      "track": {
+        "position": 27,
+        "title": "Dead Inside Shuffle",
+        "artists": "Louis Cole",
+        "spotify_track_id": "5zgcmMLv0HpraYWfsm5Plw",
+        "spotify_uri": "spotify:track:5zgcmMLv0HpraYWfsm5Plw",
+        "spotify_url": "https://open.spotify.com/track/5zgcmMLv0HpraYWfsm5Plw",
+        "duration_ms": 200000,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 28,
+      "track": {
+        "position": 28,
+        "title": "California",
+        "artists": "The Olympians",
+        "spotify_track_id": "5pZJpuPxjhfUc7wlAZr4At",
+        "spotify_uri": "spotify:track:5pZJpuPxjhfUc7wlAZr4At",
+        "spotify_url": "https://open.spotify.com/track/5pZJpuPxjhfUc7wlAZr4At",
+        "duration_ms": 251093,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 29,
+      "track": {
+        "position": 29,
+        "title": "Superstition - Single Version",
+        "artists": "Stevie Wonder",
+        "spotify_track_id": "1h2xVEoJORqrg71HocgqXd",
+        "spotify_uri": "spotify:track:1h2xVEoJORqrg71HocgqXd",
+        "spotify_url": "https://open.spotify.com/track/1h2xVEoJORqrg71HocgqXd",
+        "duration_ms": 245493,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 30,
+      "track": {
+        "position": 30,
+        "title": "Signed, Sealed, Delivered (I'm Yours)",
+        "artists": "Stevie Wonder",
+        "spotify_track_id": "0kzhMZZNmxiLG7qyJhVBHB",
+        "spotify_uri": "spotify:track:0kzhMZZNmxiLG7qyJhVBHB",
+        "spotify_url": "https://open.spotify.com/track/0kzhMZZNmxiLG7qyJhVBHB",
+        "duration_ms": 161000,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 31,
+      "track": {
+        "position": 31,
+        "title": "Walk On the Wild Side",
+        "artists": "Lou Reed",
+        "spotify_track_id": "5p3JunprHCxClJjOmcLV8G",
+        "spotify_uri": "spotify:track:5p3JunprHCxClJjOmcLV8G",
+        "spotify_url": "https://open.spotify.com/track/5p3JunprHCxClJjOmcLV8G",
+        "duration_ms": 255875,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 32,
+      "track": {
+        "position": 32,
+        "title": "Perfect Day",
+        "artists": "Lou Reed",
+        "spotify_track_id": "4TOMI010Sd4ZAX4aZ5TS85",
+        "spotify_uri": "spotify:track:4TOMI010Sd4ZAX4aZ5TS85",
+        "spotify_url": "https://open.spotify.com/track/4TOMI010Sd4ZAX4aZ5TS85",
+        "duration_ms": 226509,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 33,
+      "track": {
+        "position": 33,
+        "title": "Satellite of Love",
+        "artists": "Lou Reed",
+        "spotify_track_id": "5WyuRWUcOOhAic0tj9Pl28",
+        "spotify_uri": "spotify:track:5WyuRWUcOOhAic0tj9Pl28",
+        "spotify_url": "https://open.spotify.com/track/5WyuRWUcOOhAic0tj9Pl28",
+        "duration_ms": 222517,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 34,
+      "track": {
+        "position": 34,
+        "title": "No Children",
+        "artists": "The Mountain Goats",
+        "spotify_track_id": "5cxnSTLzGD1t9xcdmJYFVB",
+        "spotify_uri": "spotify:track:5cxnSTLzGD1t9xcdmJYFVB",
+        "spotify_url": "https://open.spotify.com/track/5cxnSTLzGD1t9xcdmJYFVB",
+        "duration_ms": 168306,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 35,
+      "track": {
+        "position": 35,
+        "title": "This Year - 2025 Remaster",
+        "artists": "The Mountain Goats",
+        "spotify_track_id": "6Ujn6IgpJ2qJCbvXYlYx31",
+        "spotify_uri": "spotify:track:6Ujn6IgpJ2qJCbvXYlYx31",
+        "spotify_url": "https://open.spotify.com/track/6Ujn6IgpJ2qJCbvXYlYx31",
+        "duration_ms": 233546,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 36,
+      "track": {
+        "position": 36,
+        "title": "Up the Wolves - 2025 Remaster",
+        "artists": "The Mountain Goats",
+        "spotify_track_id": "0muY0cJ7eoDDDCfWnzG3T2",
+        "spotify_uri": "spotify:track:0muY0cJ7eoDDDCfWnzG3T2",
+        "spotify_url": "https://open.spotify.com/track/0muY0cJ7eoDDDCfWnzG3T2",
+        "duration_ms": 207920,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 37,
+      "track": {
+        "position": 37,
+        "title": "Roma Fade",
+        "artists": "Andrew Bird",
+        "spotify_track_id": "5fMZ4cDsfhxR7gnFdtrWCy",
+        "spotify_uri": "spotify:track:5fMZ4cDsfhxR7gnFdtrWCy",
+        "spotify_url": "https://open.spotify.com/track/5fMZ4cDsfhxR7gnFdtrWCy",
+        "duration_ms": 243120,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 38,
+      "track": {
+        "position": 38,
+        "title": "Sisyphus",
+        "artists": "Andrew Bird",
+        "spotify_track_id": "403vzOZN0tETDpvFipkNIL",
+        "spotify_uri": "spotify:track:403vzOZN0tETDpvFipkNIL",
+        "spotify_url": "https://open.spotify.com/track/403vzOZN0tETDpvFipkNIL",
+        "duration_ms": 247493,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 39,
+      "track": {
+        "position": 39,
+        "title": "Hustle",
+        "artists": "Sons Of Kemet, Kojey Radical",
+        "spotify_track_id": "5YR9LQu1dLJtSc7hgS0inh",
+        "spotify_uri": "spotify:track:5YR9LQu1dLJtSc7hgS0inh",
+        "spotify_url": "https://open.spotify.com/track/5YR9LQu1dLJtSc7hgS0inh",
+        "duration_ms": 318226,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 40,
+      "track": {
+        "position": 40,
+        "title": "Burning Down the House",
+        "artists": "Talking Heads",
+        "spotify_track_id": "2VNfJpwdEQBLyXajaa6LWT",
+        "spotify_uri": "spotify:track:2VNfJpwdEQBLyXajaa6LWT",
+        "spotify_url": "https://open.spotify.com/track/2VNfJpwdEQBLyXajaa6LWT",
+        "duration_ms": 241920,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 41,
+      "track": {
+        "position": 41,
+        "title": "OMNI",
+        "artists": "corto.alto, Terra Kin",
+        "spotify_track_id": "3xBeBpEKfWlDHkqza7HiLD",
+        "spotify_uri": "spotify:track:3xBeBpEKfWlDHkqza7HiLD",
+        "spotify_url": "https://open.spotify.com/track/3xBeBpEKfWlDHkqza7HiLD",
+        "duration_ms": 134763,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 42,
+      "track": {
+        "position": 42,
+        "title": "THIEF",
+        "artists": "corto.alto",
+        "spotify_track_id": "7jlKqtSpU6ps2IHpsERILd",
+        "spotify_uri": "spotify:track:7jlKqtSpU6ps2IHpsERILd",
+        "spotify_url": "https://open.spotify.com/track/7jlKqtSpU6ps2IHpsERILd",
+        "duration_ms": 182248,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 43,
+      "track": {
+        "position": 43,
+        "title": "Latency",
+        "artists": "corto.alto",
+        "spotify_track_id": "0AK45jDZ5g8KmDLk62Vebw",
+        "spotify_uri": "spotify:track:0AK45jDZ5g8KmDLk62Vebw",
+        "spotify_url": "https://open.spotify.com/track/0AK45jDZ5g8KmDLk62Vebw",
+        "duration_ms": 226332,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 44,
+      "track": {
+        "position": 44,
+        "title": "WHODIS",
+        "artists": "corto.alto, Mick Jenkins",
+        "spotify_track_id": "6lJe7XIytZ1t9DTpoAfxto",
+        "spotify_uri": "spotify:track:6lJe7XIytZ1t9DTpoAfxto",
+        "spotify_url": "https://open.spotify.com/track/6lJe7XIytZ1t9DTpoAfxto",
+        "duration_ms": 133356,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 45,
+      "track": {
+        "position": 45,
+        "title": "And Go POOF...!",
+        "artists": "MonoNeon, Grandma Liz",
+        "spotify_track_id": "0DbnFHFllOyOA0JNgLckFR",
+        "spotify_uri": "spotify:track:0DbnFHFllOyOA0JNgLckFR",
+        "spotify_url": "https://open.spotify.com/track/0DbnFHFllOyOA0JNgLckFR",
+        "duration_ms": 235009,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 46,
+      "track": {
+        "position": 46,
+        "title": "Jelly Roll",
+        "artists": "MonoNeon",
+        "spotify_track_id": "3Pz39nqBJuqqHS0iqtzlC5",
+        "spotify_uri": "spotify:track:3Pz39nqBJuqqHS0iqtzlC5",
+        "spotify_url": "https://open.spotify.com/track/3Pz39nqBJuqqHS0iqtzlC5",
+        "duration_ms": 217800,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 47,
+      "track": {
+        "position": 47,
+        "title": "Full Circle",
+        "artists": "MonoNeon, Mavis Staples",
+        "spotify_track_id": "3PqkmPsvaSVSDr5Mt8O7lD",
+        "spotify_uri": "spotify:track:3PqkmPsvaSVSDr5Mt8O7lD",
+        "spotify_url": "https://open.spotify.com/track/3PqkmPsvaSVSDr5Mt8O7lD",
+        "duration_ms": 224302,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 48,
+      "track": {
+        "position": 48,
+        "title": "Games Without Frontiers",
+        "artists": "Peter Gabriel",
+        "spotify_track_id": "1SXSLvVq87U2DctZDXU5Id",
+        "spotify_uri": "spotify:track:1SXSLvVq87U2DctZDXU5Id",
+        "spotify_url": "https://open.spotify.com/track/1SXSLvVq87U2DctZDXU5Id",
+        "duration_ms": 246666,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 49,
+      "track": {
+        "position": 49,
+        "title": "Solsbury Hill",
+        "artists": "Peter Gabriel",
+        "spotify_track_id": "6vZZtivPrtpggT5SSXsYTy",
+        "spotify_uri": "spotify:track:6vZZtivPrtpggT5SSXsYTy",
+        "spotify_url": "https://open.spotify.com/track/6vZZtivPrtpggT5SSXsYTy",
+        "duration_ms": 261560,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 50,
+      "track": {
+        "position": 50,
+        "title": "The Boy In the Bubble",
+        "artists": "Paul Simon",
+        "spotify_track_id": "1sor6zErvAVNIYtBfMZEnN",
+        "spotify_uri": "spotify:track:1sor6zErvAVNIYtBfMZEnN",
+        "spotify_url": "https://open.spotify.com/track/1sor6zErvAVNIYtBfMZEnN",
+        "duration_ms": 239133,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 51,
+      "track": {
+        "position": 51,
+        "title": "You Can Call Me Al",
+        "artists": "Paul Simon",
+        "spotify_track_id": "75wFI2uZqghZV2UjfKXiA0",
+        "spotify_uri": "spotify:track:75wFI2uZqghZV2UjfKXiA0",
+        "spotify_url": "https://open.spotify.com/track/75wFI2uZqghZV2UjfKXiA0",
+        "duration_ms": 280586,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 52,
+      "track": {
+        "position": 52,
+        "title": "Kodachrome",
+        "artists": "Paul Simon",
+        "spotify_track_id": "3f0U5NaD1bCk8nmKpn2ZJY",
+        "spotify_uri": "spotify:track:3f0U5NaD1bCk8nmKpn2ZJY",
+        "spotify_url": "https://open.spotify.com/track/3f0U5NaD1bCk8nmKpn2ZJY",
+        "duration_ms": 215400,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 53,
+      "track": {
+        "position": 53,
+        "title": "Pale Blue Eyes",
+        "artists": "The Velvet Underground",
+        "spotify_track_id": "11VwZwNF29HrqwalYUMitb",
+        "spotify_uri": "spotify:track:11VwZwNF29HrqwalYUMitb",
+        "spotify_url": "https://open.spotify.com/track/11VwZwNF29HrqwalYUMitb",
+        "duration_ms": 339533,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 54,
+      "track": {
+        "position": 54,
+        "title": "Sunday Morning",
+        "artists": "The Velvet Underground, Nico",
+        "spotify_track_id": "11607FzqoipskTsXrwEHnJ",
+        "spotify_uri": "spotify:track:11607FzqoipskTsXrwEHnJ",
+        "spotify_url": "https://open.spotify.com/track/11607FzqoipskTsXrwEHnJ",
+        "duration_ms": 175893,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 55,
+      "track": {
+        "position": 55,
+        "title": "The Safety Dance",
+        "artists": "Men Without Hats",
+        "spotify_track_id": "5ZpDiWqCG93McsnuHu9uCR",
+        "spotify_uri": "spotify:track:5ZpDiWqCG93McsnuHu9uCR",
+        "spotify_url": "https://open.spotify.com/track/5ZpDiWqCG93McsnuHu9uCR",
+        "duration_ms": 277480,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 56,
+      "track": {
+        "position": 56,
+        "title": "Pop Goes The World - Re-Record",
+        "artists": "Men Without Hats",
+        "spotify_track_id": "5bO9BtgCnDc27XUM3T4m91",
+        "spotify_uri": "spotify:track:5bO9BtgCnDc27XUM3T4m91",
+        "spotify_url": "https://open.spotify.com/track/5bO9BtgCnDc27XUM3T4m91",
+        "duration_ms": 232624,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 57,
+      "track": {
+        "position": 57,
+        "title": "It Feels Good To Write A Song",
+        "artists": "Vulfmon, Antwaun Stanley, Jacob Jeffries",
+        "spotify_track_id": "7KGSsbQK9CXptKZqOwoJ39",
+        "spotify_uri": "spotify:track:7KGSsbQK9CXptKZqOwoJ39",
+        "spotify_url": "https://open.spotify.com/track/7KGSsbQK9CXptKZqOwoJ39",
+        "duration_ms": 178145,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 58,
+      "track": {
+        "position": 58,
+        "title": "1612",
+        "artists": "Vulfpeck",
+        "spotify_track_id": "2h7tTDVfZK8YEAOroBJJ2i",
+        "spotify_uri": "spotify:track:2h7tTDVfZK8YEAOroBJJ2i",
+        "spotify_url": "https://open.spotify.com/track/2h7tTDVfZK8YEAOroBJJ2i",
+        "duration_ms": 199639,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 59,
+      "track": {
+        "position": 59,
+        "title": "Come On Up To The House",
+        "artists": "Tom Waits",
+        "spotify_track_id": "7zhbOCrOKbncbqKvSwQx9R",
+        "spotify_uri": "spotify:track:7zhbOCrOKbncbqKvSwQx9R",
+        "spotify_url": "https://open.spotify.com/track/7zhbOCrOKbncbqKvSwQx9R",
+        "duration_ms": 276920,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 60,
+      "track": {
+        "position": 60,
+        "title": "Step Right Up",
+        "artists": "Tom Waits",
+        "spotify_track_id": "2w78IVFn0nad1tcG5RHyTx",
+        "spotify_uri": "spotify:track:2w78IVFn0nad1tcG5RHyTx",
+        "spotify_url": "https://open.spotify.com/track/2w78IVFn0nad1tcG5RHyTx",
+        "duration_ms": 343066,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 61,
+      "track": {
+        "position": 61,
+        "title": "Walking Spanish - 2023 Remaster",
+        "artists": "Tom Waits",
+        "spotify_track_id": "1OYstLDx4aCQQV19ZzNmBt",
+        "spotify_uri": "spotify:track:1OYstLDx4aCQQV19ZzNmBt",
+        "spotify_url": "https://open.spotify.com/track/1OYstLDx4aCQQV19ZzNmBt",
+        "duration_ms": 186440,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 62,
+      "track": {
+        "position": 62,
+        "title": "Alice",
+        "artists": "Tom Waits",
+        "spotify_track_id": "6flhPfJHRcQ1jiXojPen9J",
+        "spotify_uri": "spotify:track:6flhPfJHRcQ1jiXojPen9J",
+        "spotify_url": "https://open.spotify.com/track/6flhPfJHRcQ1jiXojPen9J",
+        "duration_ms": 268613,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Harvest Sky",
+      "playlist_id": "2ddrH3fPsiCClCX6tP7wSq",
+      "position": 63,
+      "track": {
+        "position": 63,
+        "title": "Stranger Than Fiction",
+        "artists": "Moses Boyd",
+        "spotify_track_id": "26b7DkpsVvOSnHgFnHJ4RV",
+        "spotify_uri": "spotify:track:26b7DkpsVvOSnHgFnHJ4RV",
+        "spotify_url": "https://open.spotify.com/track/26b7DkpsVvOSnHgFnHJ4RV",
+        "duration_ms": 294840,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Red",
+      "playlist_id": "49BKzgX6mxXQaqkTKZ8pET",
+      "position": 1,
+      "track": {
+        "position": 1,
+        "title": "Walking Spanish - 2023 Remaster",
+        "artists": "Tom Waits",
+        "spotify_track_id": "1OYstLDx4aCQQV19ZzNmBt",
+        "spotify_uri": "spotify:track:1OYstLDx4aCQQV19ZzNmBt",
+        "spotify_url": "https://open.spotify.com/track/1OYstLDx4aCQQV19ZzNmBt",
+        "duration_ms": 186440,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Red",
+      "playlist_id": "49BKzgX6mxXQaqkTKZ8pET",
+      "position": 2,
+      "track": {
+        "position": 2,
+        "title": "Stranger Than Fiction",
+        "artists": "Moses Boyd",
+        "spotify_track_id": "26b7DkpsVvOSnHgFnHJ4RV",
+        "spotify_uri": "spotify:track:26b7DkpsVvOSnHgFnHJ4RV",
+        "spotify_url": "https://open.spotify.com/track/26b7DkpsVvOSnHgFnHJ4RV",
+        "duration_ms": 294840,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Blue",
+      "playlist_id": "5vhgB7s407RI2WbZ8bSDmP",
+      "position": 1,
+      "track": {
+        "position": 1,
+        "title": "Castle - Daniel Avery Remix (2027 Remaster)",
+        "artists": "Das SPEZIAL, Daniel Avery",
+        "spotify_track_id": "6YksCwW9wliv3R3InJtAGO",
+        "spotify_uri": "spotify:track:6YksCwW9wliv3R3InJtAGO",
+        "spotify_url": "https://open.spotify.com/track/6YksCwW9wliv3R3InJtAGO",
+        "duration_ms": 222000,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Blue",
+      "playlist_id": "5vhgB7s407RI2WbZ8bSDmP",
+      "position": 2,
+      "track": {
+        "position": 2,
+        "title": "harvest sky",
+        "artists": "Oklou, underscores",
+        "spotify_track_id": "3M8bJdRfYj1S5iKZIgwAnH",
+        "spotify_uri": "spotify:track:3M8bJdRfYj1S5iKZIgwAnH",
+        "spotify_url": "https://open.spotify.com/track/3M8bJdRfYj1S5iKZIgwAnH",
+        "duration_ms": 233896,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Blue",
+      "playlist_id": "5vhgB7s407RI2WbZ8bSDmP",
+      "position": 3,
+      "track": {
+        "position": 3,
+        "title": "2026",
+        "artists": "Ö, Nömak, A. G. Cook",
+        "spotify_track_id": "0H03dWs6Z1RkvDsbmmuDFl",
+        "spotify_uri": "spotify:track:0H03dWs6Z1RkvDsbmmuDFl",
+        "spotify_url": "https://open.spotify.com/track/0H03dWs6Z1RkvDsbmmuDFl",
+        "duration_ms": 296834,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Blue",
+      "playlist_id": "5vhgB7s407RI2WbZ8bSDmP",
+      "position": 4,
+      "track": {
+        "position": 4,
+        "title": "Fuck My Computer",
+        "artists": "Ninajirachi",
+        "spotify_track_id": "5ZbztTcvj6QWWbeYsL4GTa",
+        "spotify_uri": "spotify:track:5ZbztTcvj6QWWbeYsL4GTa",
+        "spotify_url": "https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa",
+        "duration_ms": 190577,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 1,
+      "track": {
+        "position": 1,
+        "title": "Fleurs",
+        "artists": "Mathieu David Gagnon, Flore Laurentienne",
+        "spotify_track_id": "4h9LheKdWeoIA2MitH8kAW",
+        "spotify_uri": "spotify:track:4h9LheKdWeoIA2MitH8kAW",
+        "spotify_url": "https://open.spotify.com/track/4h9LheKdWeoIA2MitH8kAW",
+        "duration_ms": 189348,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 2,
+      "track": {
+        "position": 2,
+        "title": "Running",
+        "artists": "Felix Rösch",
+        "spotify_track_id": "0YgU9E7YB8oe8UOTtemFNp",
+        "spotify_uri": "spotify:track:0YgU9E7YB8oe8UOTtemFNp",
+        "spotify_url": "https://open.spotify.com/track/0YgU9E7YB8oe8UOTtemFNp",
+        "duration_ms": 186428,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 3,
+      "track": {
+        "position": 3,
+        "title": "Roma Fade",
+        "artists": "Andrew Bird",
+        "spotify_track_id": "5fMZ4cDsfhxR7gnFdtrWCy",
+        "spotify_uri": "spotify:track:5fMZ4cDsfhxR7gnFdtrWCy",
+        "spotify_url": "https://open.spotify.com/track/5fMZ4cDsfhxR7gnFdtrWCy",
+        "duration_ms": 243120,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 4,
+      "track": {
+        "position": 4,
+        "title": "Left Handed Kisses",
+        "artists": "Andrew Bird",
+        "spotify_track_id": "69zgVn6XO4OWlXaVobQNQt",
+        "spotify_uri": "spotify:track:69zgVn6XO4OWlXaVobQNQt",
+        "spotify_url": "https://open.spotify.com/track/69zgVn6XO4OWlXaVobQNQt",
+        "duration_ms": 194693,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 5,
+      "track": {
+        "position": 5,
+        "title": "Sisyphus",
+        "artists": "Andrew Bird",
+        "spotify_track_id": "403vzOZN0tETDpvFipkNIL",
+        "spotify_uri": "spotify:track:403vzOZN0tETDpvFipkNIL",
+        "spotify_url": "https://open.spotify.com/track/403vzOZN0tETDpvFipkNIL",
+        "duration_ms": 247493,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 6,
+      "track": {
+        "position": 6,
+        "title": "Bloodless",
+        "artists": "Andrew Bird",
+        "spotify_track_id": "0lWLMR456FAFjlLIEBLzWf",
+        "spotify_uri": "spotify:track:0lWLMR456FAFjlLIEBLzWf",
+        "spotify_url": "https://open.spotify.com/track/0lWLMR456FAFjlLIEBLzWf",
+        "duration_ms": 389160,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 7,
+      "track": {
+        "position": 7,
+        "title": "Three White Horses",
+        "artists": "Andrew Bird",
+        "spotify_track_id": "219J8AI5xQfjY4639KoBLa",
+        "spotify_uri": "spotify:track:219J8AI5xQfjY4639KoBLa",
+        "spotify_url": "https://open.spotify.com/track/219J8AI5xQfjY4639KoBLa",
+        "duration_ms": 193666,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 8,
+      "track": {
+        "position": 8,
+        "title": "VYZEE",
+        "artists": "SOPHIE",
+        "spotify_track_id": "48TKaLj9x4L329teHsLngL",
+        "spotify_uri": "spotify:track:48TKaLj9x4L329teHsLngL",
+        "spotify_url": "https://open.spotify.com/track/48TKaLj9x4L329teHsLngL",
+        "duration_ms": 202531,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 9,
+      "track": {
+        "position": 9,
+        "title": "Faceshopping",
+        "artists": "SOPHIE",
+        "spotify_track_id": "2rN1ODOsaNfYu782rw36jR",
+        "spotify_uri": "spotify:track:2rN1ODOsaNfYu782rw36jR",
+        "spotify_url": "https://open.spotify.com/track/2rN1ODOsaNfYu782rw36jR",
+        "duration_ms": 236937,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 10,
+      "track": {
+        "position": 10,
+        "title": "Immaterial",
+        "artists": "SOPHIE",
+        "spotify_track_id": "1huN927tTdSiwF90FBHXkT",
+        "spotify_uri": "spotify:track:1huN927tTdSiwF90FBHXkT",
+        "spotify_url": "https://open.spotify.com/track/1huN927tTdSiwF90FBHXkT",
+        "duration_ms": 232806,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 11,
+      "track": {
+        "position": 11,
+        "title": "Lost Everything",
+        "artists": "Thy Slaughter, A. G. Cook, Finn Keane",
+        "spotify_track_id": "0kFGH275MvfErxZlYn7pqJ",
+        "spotify_uri": "spotify:track:0kFGH275MvfErxZlYn7pqJ",
+        "spotify_url": "https://open.spotify.com/track/0kFGH275MvfErxZlYn7pqJ",
+        "duration_ms": 241368,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 12,
+      "track": {
+        "position": 12,
+        "title": "Sentence - Silver Session",
+        "artists": "Thy Slaughter, A. G. Cook, Finn Keane",
+        "spotify_track_id": "3v5iwiAZ9NBHJrn6Wdr9cm",
+        "spotify_uri": "spotify:track:3v5iwiAZ9NBHJrn6Wdr9cm",
+        "spotify_url": "https://open.spotify.com/track/3v5iwiAZ9NBHJrn6Wdr9cm",
+        "duration_ms": 145263,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 13,
+      "track": {
+        "position": 13,
+        "title": "If I Knew - Silver Session",
+        "artists": "Thy Slaughter, A. G. Cook, Finn Keane",
+        "spotify_track_id": "2QhPXPtLNtjS6MkjEykF34",
+        "spotify_uri": "spotify:track:2QhPXPtLNtjS6MkjEykF34",
+        "spotify_url": "https://open.spotify.com/track/2QhPXPtLNtjS6MkjEykF34",
+        "duration_ms": 182232,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 14,
+      "track": {
+        "position": 14,
+        "title": "Immortal - Silver Session",
+        "artists": "Thy Slaughter, A. G. Cook, Finn Keane",
+        "spotify_track_id": "3NIEw6VtFTXktrUGcPrxEM",
+        "spotify_uri": "spotify:track:3NIEw6VtFTXktrUGcPrxEM",
+        "spotify_url": "https://open.spotify.com/track/3NIEw6VtFTXktrUGcPrxEM",
+        "duration_ms": 186702,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 15,
+      "track": {
+        "position": 15,
+        "title": "Le Pain qui chante",
+        "artists": "Vulfmon, Jacob Jeffries",
+        "spotify_track_id": "3TwkpMVVVLYwV7sVlpsyOC",
+        "spotify_uri": "spotify:track:3TwkpMVVVLYwV7sVlpsyOC",
+        "spotify_url": "https://open.spotify.com/track/3TwkpMVVVLYwV7sVlpsyOC",
+        "duration_ms": 160009,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 16,
+      "track": {
+        "position": 16,
+        "title": "Valk",
+        "artists": "Vulfmon",
+        "spotify_track_id": "7KBtiFXoEhrJKAT7RSBSLQ",
+        "spotify_uri": "spotify:track:7KBtiFXoEhrJKAT7RSBSLQ",
+        "spotify_url": "https://open.spotify.com/track/7KBtiFXoEhrJKAT7RSBSLQ",
+        "duration_ms": 169142,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 17,
+      "track": {
+        "position": 17,
+        "title": "Rye Lane Shuffle",
+        "artists": "Moses Boyd",
+        "spotify_track_id": "2LCxMkWQ8DGL4VJwZSgLAB",
+        "spotify_uri": "spotify:track:2LCxMkWQ8DGL4VJwZSgLAB",
+        "spotify_url": "https://open.spotify.com/track/2LCxMkWQ8DGL4VJwZSgLAB",
+        "duration_ms": 266226,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 18,
+      "track": {
+        "position": 18,
+        "title": "Corn Does Grow",
+        "artists": "Theo Katzman, 10 Good Songs",
+        "spotify_track_id": "3pc7Pgoetgnttp6dyIu9US",
+        "spotify_uri": "spotify:track:3pc7Pgoetgnttp6dyIu9US",
+        "spotify_url": "https://open.spotify.com/track/3pc7Pgoetgnttp6dyIu9US",
+        "duration_ms": 225159,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 19,
+      "track": {
+        "position": 19,
+        "title": "I Am You",
+        "artists": "Ö, Nömak",
+        "spotify_track_id": "6uqAnS46tRqPbIuO41l6EQ",
+        "spotify_uri": "spotify:track:6uqAnS46tRqPbIuO41l6EQ",
+        "spotify_url": "https://open.spotify.com/track/6uqAnS46tRqPbIuO41l6EQ",
+        "duration_ms": 65080,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 20,
+      "track": {
+        "position": 20,
+        "title": "St Henri",
+        "artists": "Ö, Nömak",
+        "spotify_track_id": "2Zu8GTKVR2iXR3ZJIbbky3",
+        "spotify_uri": "spotify:track:2Zu8GTKVR2iXR3ZJIbbky3",
+        "spotify_url": "https://open.spotify.com/track/2Zu8GTKVR2iXR3ZJIbbky3",
+        "duration_ms": 316693,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 21,
+      "track": {
+        "position": 21,
+        "title": "Good Things on the Way",
+        "artists": "Ö, Nömak",
+        "spotify_track_id": "45kbRLt6fSMQavA1Zn9fzY",
+        "spotify_uri": "spotify:track:45kbRLt6fSMQavA1Zn9fzY",
+        "spotify_url": "https://open.spotify.com/track/45kbRLt6fSMQavA1Zn9fzY",
+        "duration_ms": 190560,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 22,
+      "track": {
+        "position": 22,
+        "title": "AFK",
+        "artists": "Ö, Nömak, A. G. Cook",
+        "spotify_track_id": "1tZF2qAjWjqJB45rj7ZrdW",
+        "spotify_uri": "spotify:track:1tZF2qAjWjqJB45rj7ZrdW",
+        "spotify_url": "https://open.spotify.com/track/1tZF2qAjWjqJB45rj7ZrdW",
+        "duration_ms": 267333,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 23,
+      "track": {
+        "position": 23,
+        "title": "Secret Garden",
+        "artists": "Ö, Nömak",
+        "spotify_track_id": "172wkVKqT2Q5xYvI2ez5MI",
+        "spotify_uri": "spotify:track:172wkVKqT2Q5xYvI2ez5MI",
+        "spotify_url": "https://open.spotify.com/track/172wkVKqT2Q5xYvI2ez5MI",
+        "duration_ms": 306026,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 24,
+      "track": {
+        "position": 24,
+        "title": "Garden Extra wet",
+        "artists": "Ö, Nömak",
+        "spotify_track_id": "3ASDIdKuVsCtxv0PkOrsoe",
+        "spotify_uri": "spotify:track:3ASDIdKuVsCtxv0PkOrsoe",
+        "spotify_url": "https://open.spotify.com/track/3ASDIdKuVsCtxv0PkOrsoe",
+        "duration_ms": 600000,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": false,
+        "duration_ok": false,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 25,
+      "track": {
+        "position": 25,
+        "title": "Note To My Future-Self",
+        "artists": "Nömak",
+        "spotify_track_id": "6QKgi1gRNmV62tYYrUiqRa",
+        "spotify_uri": "spotify:track:6QKgi1gRNmV62tYYrUiqRa",
+        "spotify_url": "https://open.spotify.com/track/6QKgi1gRNmV62tYYrUiqRa",
+        "duration_ms": 233818,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 26,
+      "track": {
+        "position": 26,
+        "title": "Poplife",
+        "artists": "umru, underscores",
+        "spotify_track_id": "2cClnOEBnNJWxbLuTFVIgK",
+        "spotify_uri": "spotify:track:2cClnOEBnNJWxbLuTFVIgK",
+        "spotify_url": "https://open.spotify.com/track/2cClnOEBnNJWxbLuTFVIgK",
+        "duration_ms": 163074,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 27,
+      "track": {
+        "position": 27,
+        "title": "I Don't Sell - Records Remix",
+        "artists": "umru, Chase Icon, JEL: The Digital Dream Girl",
+        "spotify_track_id": "6Ou2HNjSmOQHShb22AJRmk",
+        "spotify_uri": "spotify:track:6Ou2HNjSmOQHShb22AJRmk",
+        "spotify_url": "https://open.spotify.com/track/6Ou2HNjSmOQHShb22AJRmk",
+        "duration_ms": 162213,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 28,
+      "track": {
+        "position": 28,
+        "title": "movinglikeazombie - remix",
+        "artists": "ericdoa, umru, SEBii, angelus, kmoe, Lewis Grant, savepoint, Tony Velour, emotegi, d0llywood1",
+        "spotify_track_id": "7xvyaMqkhnqnpTMgv7j3A2",
+        "spotify_uri": "spotify:track:7xvyaMqkhnqnpTMgv7j3A2",
+        "spotify_url": "https://open.spotify.com/track/7xvyaMqkhnqnpTMgv7j3A2",
+        "duration_ms": 465424,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 29,
+      "track": {
+        "position": 29,
+        "title": "2026",
+        "artists": "Ö, Nömak, A. G. Cook",
+        "spotify_track_id": "0H03dWs6Z1RkvDsbmmuDFl",
+        "spotify_uri": "spotify:track:0H03dWs6Z1RkvDsbmmuDFl",
+        "spotify_url": "https://open.spotify.com/track/0H03dWs6Z1RkvDsbmmuDFl",
+        "duration_ms": 296834,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 30,
+      "track": {
+        "position": 30,
+        "title": "Idyll",
+        "artists": "A. G. Cook",
+        "spotify_track_id": "4HaP4D1qBO3sUTyA845hV1",
+        "spotify_uri": "spotify:track:4HaP4D1qBO3sUTyA845hV1",
+        "spotify_url": "https://open.spotify.com/track/4HaP4D1qBO3sUTyA845hV1",
+        "duration_ms": 300739,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 31,
+      "track": {
+        "position": 31,
+        "title": "Do It",
+        "artists": "underscores",
+        "spotify_track_id": "4BBL8YQ1SUhSbcsEguX8kL",
+        "spotify_uri": "spotify:track:4BBL8YQ1SUhSbcsEguX8kL",
+        "spotify_url": "https://open.spotify.com/track/4BBL8YQ1SUhSbcsEguX8kL",
+        "duration_ms": 213145,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 32,
+      "track": {
+        "position": 32,
+        "title": "storm",
+        "artists": "Night Tapes",
+        "spotify_track_id": "3Jo13MZ9GlmCLcNvJ4LDXb",
+        "spotify_uri": "spotify:track:3Jo13MZ9GlmCLcNvJ4LDXb",
+        "spotify_url": "https://open.spotify.com/track/3Jo13MZ9GlmCLcNvJ4LDXb",
+        "duration_ms": 248264,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 33,
+      "track": {
+        "position": 33,
+        "title": "Xcxoplex (with Charli XCX)",
+        "artists": "A. G. Cook, Charli xcx",
+        "spotify_track_id": "3Qtc8RGzuzbDGBpZ3tya7s",
+        "spotify_uri": "spotify:track:3Qtc8RGzuzbDGBpZ3tya7s",
+        "spotify_url": "https://open.spotify.com/track/3Qtc8RGzuzbDGBpZ3tya7s",
+        "duration_ms": 141866,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 34,
+      "track": {
+        "position": 34,
+        "title": "L'eau Claire",
+        "artists": "Ö, Nömak, Régina Demina",
+        "spotify_track_id": "64LrzbIpeD9R5nsuMYUkPk",
+        "spotify_uri": "spotify:track:64LrzbIpeD9R5nsuMYUkPk",
+        "spotify_url": "https://open.spotify.com/track/64LrzbIpeD9R5nsuMYUkPk",
+        "duration_ms": 136774,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 35,
+      "track": {
+        "position": 35,
+        "title": "Hit The Target - Vulfmix",
+        "artists": "Vulfmon, Eddie Barbash",
+        "spotify_track_id": "5wF7piC4tozNAtDTdOPQHG",
+        "spotify_uri": "spotify:track:5wF7piC4tozNAtDTdOPQHG",
+        "spotify_url": "https://open.spotify.com/track/5wF7piC4tozNAtDTdOPQHG",
+        "duration_ms": 168477,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 36,
+      "track": {
+        "position": 36,
+        "title": "Banc de poissons",
+        "artists": "Vulfmon, Jacob Jeffries",
+        "spotify_track_id": "7tOXbkBxEfy9fkXb8SqnER",
+        "spotify_uri": "spotify:track:7tOXbkBxEfy9fkXb8SqnER",
+        "spotify_url": "https://open.spotify.com/track/7tOXbkBxEfy9fkXb8SqnER",
+        "duration_ms": 159708,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 37,
+      "track": {
+        "position": 37,
+        "title": "I Can’t Party",
+        "artists": "Vulfmon",
+        "spotify_track_id": "2om87zUjvUhR1unHdqLo1Z",
+        "spotify_uri": "spotify:track:2om87zUjvUhR1unHdqLo1Z",
+        "spotify_url": "https://open.spotify.com/track/2om87zUjvUhR1unHdqLo1Z",
+        "duration_ms": 145003,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 38,
+      "track": {
+        "position": 38,
+        "title": "Alone Again, Naturally",
+        "artists": "Vulfmon, Monica Martin, MAE.SUN",
+        "spotify_track_id": "4zmJW5SgjcZx04xxJx5UBg",
+        "spotify_uri": "spotify:track:4zmJW5SgjcZx04xxJx5UBg",
+        "spotify_url": "https://open.spotify.com/track/4zmJW5SgjcZx04xxJx5UBg",
+        "duration_ms": 211672,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 39,
+      "track": {
+        "position": 39,
+        "title": "Sleep For Days",
+        "artists": "Vulfmon, Jackie Evans",
+        "spotify_track_id": "7qZFmspvz32Iy8R3RqGtet",
+        "spotify_uri": "spotify:track:7qZFmspvz32Iy8R3RqGtet",
+        "spotify_url": "https://open.spotify.com/track/7qZFmspvz32Iy8R3RqGtet",
+        "duration_ms": 173562,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 40,
+      "track": {
+        "position": 40,
+        "title": "End of the World",
+        "artists": "Jackie Evans, Vulfmon",
+        "spotify_track_id": "46w3fWpCpKKyutQurKgs9X",
+        "spotify_uri": "spotify:track:46w3fWpCpKKyutQurKgs9X",
+        "spotify_url": "https://open.spotify.com/track/46w3fWpCpKKyutQurKgs9X",
+        "duration_ms": 151129,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 41,
+      "track": {
+        "position": 41,
+        "title": "Continuum 1",
+        "artists": "Nala Sinephro",
+        "spotify_track_id": "2HwPbhzKbOT0Tfa5QAXSER",
+        "spotify_uri": "spotify:track:2HwPbhzKbOT0Tfa5QAXSER",
+        "spotify_url": "https://open.spotify.com/track/2HwPbhzKbOT0Tfa5QAXSER",
+        "duration_ms": 433750,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 42,
+      "track": {
+        "position": 42,
+        "title": "My Queen Is Ada Eastman",
+        "artists": "Sons Of Kemet, Joshua Idehen",
+        "spotify_track_id": "2iRy66b9oGfv2hg48EeaTt",
+        "spotify_uri": "spotify:track:2iRy66b9oGfv2hg48EeaTt",
+        "spotify_url": "https://open.spotify.com/track/2iRy66b9oGfv2hg48EeaTt",
+        "duration_ms": 399733,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 43,
+      "track": {
+        "position": 43,
+        "title": "Times",
+        "artists": "Cecile Believe",
+        "spotify_track_id": "1NQzOaT0H2htv6u6V4RPmm",
+        "spotify_uri": "spotify:track:1NQzOaT0H2htv6u6V4RPmm",
+        "spotify_url": "https://open.spotify.com/track/1NQzOaT0H2htv6u6V4RPmm",
+        "duration_ms": 224189,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 44,
+      "track": {
+        "position": 44,
+        "title": "Show Me What",
+        "artists": "A. G. Cook, Cecile Believe",
+        "spotify_track_id": "0qJtV82bKOgB2kvfa8IrZp",
+        "spotify_uri": "spotify:track:0qJtV82bKOgB2kvfa8IrZp",
+        "spotify_url": "https://open.spotify.com/track/0qJtV82bKOgB2kvfa8IrZp",
+        "duration_ms": 169500,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 45,
+      "track": {
+        "position": 45,
+        "title": "Rapture in Blue",
+        "artists": "Daniel Avery, Cecile Believe",
+        "spotify_track_id": "4KNCz6CEgAdB4pB6T1btnm",
+        "spotify_uri": "spotify:track:4KNCz6CEgAdB4pB6T1btnm",
+        "spotify_url": "https://open.spotify.com/track/4KNCz6CEgAdB4pB6T1btnm",
+        "duration_ms": 253038,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 46,
+      "track": {
+        "position": 46,
+        "title": "viscus",
+        "artists": "Oklou, FKA twigs",
+        "spotify_track_id": "0HMmlJFPzK9YEP17mVmBHV",
+        "spotify_uri": "spotify:track:0HMmlJFPzK9YEP17mVmBHV",
+        "spotify_url": "https://open.spotify.com/track/0HMmlJFPzK9YEP17mVmBHV",
+        "duration_ms": 220534,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 47,
+      "track": {
+        "position": 47,
+        "title": "My Queen Is Doreen Lawrence",
+        "artists": "Sons Of Kemet, Joshua Idehen",
+        "spotify_track_id": "5PLkuXQ7PUEOR7sf2Ua8ws",
+        "spotify_uri": "spotify:track:5PLkuXQ7PUEOR7sf2Ua8ws",
+        "spotify_url": "https://open.spotify.com/track/5PLkuXQ7PUEOR7sf2Ua8ws",
+        "duration_ms": 408186,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 48,
+      "track": {
+        "position": 48,
+        "title": "Silver",
+        "artists": "A. G. Cook",
+        "spotify_track_id": "7jckam3u2rKAPqwscTcBY1",
+        "spotify_uri": "spotify:track:7jckam3u2rKAPqwscTcBY1",
+        "spotify_url": "https://open.spotify.com/track/7jckam3u2rKAPqwscTcBY1",
+        "duration_ms": 122526,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 49,
+      "track": {
+        "position": 49,
+        "title": "Fuji or a Trek",
+        "artists": "FORAGER",
+        "spotify_track_id": "6QiAh7atW5ax1EPQHiPfre",
+        "spotify_uri": "spotify:track:6QiAh7atW5ax1EPQHiPfre",
+        "spotify_url": "https://open.spotify.com/track/6QiAh7atW5ax1EPQHiPfre",
+        "duration_ms": 267334,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 50,
+      "track": {
+        "position": 50,
+        "title": "Dead Inside Shuffle",
+        "artists": "Louis Cole",
+        "spotify_track_id": "5zgcmMLv0HpraYWfsm5Plw",
+        "spotify_uri": "spotify:track:5zgcmMLv0HpraYWfsm5Plw",
+        "spotify_url": "https://open.spotify.com/track/5zgcmMLv0HpraYWfsm5Plw",
+        "duration_ms": 200000,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 51,
+      "track": {
+        "position": 51,
+        "title": "California",
+        "artists": "The Olympians",
+        "spotify_track_id": "5pZJpuPxjhfUc7wlAZr4At",
+        "spotify_uri": "spotify:track:5pZJpuPxjhfUc7wlAZr4At",
+        "spotify_url": "https://open.spotify.com/track/5pZJpuPxjhfUc7wlAZr4At",
+        "duration_ms": 251093,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 52,
+      "track": {
+        "position": 52,
+        "title": "Superstition - Single Version",
+        "artists": "Stevie Wonder",
+        "spotify_track_id": "1h2xVEoJORqrg71HocgqXd",
+        "spotify_uri": "spotify:track:1h2xVEoJORqrg71HocgqXd",
+        "spotify_url": "https://open.spotify.com/track/1h2xVEoJORqrg71HocgqXd",
+        "duration_ms": 245493,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 53,
+      "track": {
+        "position": 53,
+        "title": "Latency",
+        "artists": "corto.alto",
+        "spotify_track_id": "0AK45jDZ5g8KmDLk62Vebw",
+        "spotify_uri": "spotify:track:0AK45jDZ5g8KmDLk62Vebw",
+        "spotify_url": "https://open.spotify.com/track/0AK45jDZ5g8KmDLk62Vebw",
+        "duration_ms": 226332,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 54,
+      "track": {
+        "position": 54,
+        "title": "1612",
+        "artists": "Vulfpeck",
+        "spotify_track_id": "2h7tTDVfZK8YEAOroBJJ2i",
+        "spotify_uri": "spotify:track:2h7tTDVfZK8YEAOroBJJ2i",
+        "spotify_url": "https://open.spotify.com/track/2h7tTDVfZK8YEAOroBJJ2i",
+        "duration_ms": 199639,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 55,
+      "track": {
+        "position": 55,
+        "title": "Pop Goes The World - Re-Record",
+        "artists": "Men Without Hats",
+        "spotify_track_id": "5bO9BtgCnDc27XUM3T4m91",
+        "spotify_uri": "spotify:track:5bO9BtgCnDc27XUM3T4m91",
+        "spotify_url": "https://open.spotify.com/track/5bO9BtgCnDc27XUM3T4m91",
+        "duration_ms": 232624,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 56,
+      "track": {
+        "position": 56,
+        "title": "Come On Up To The House",
+        "artists": "Tom Waits",
+        "spotify_track_id": "7zhbOCrOKbncbqKvSwQx9R",
+        "spotify_uri": "spotify:track:7zhbOCrOKbncbqKvSwQx9R",
+        "spotify_url": "https://open.spotify.com/track/7zhbOCrOKbncbqKvSwQx9R",
+        "duration_ms": 276920,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 57,
+      "track": {
+        "position": 57,
+        "title": "Step Right Up",
+        "artists": "Tom Waits",
+        "spotify_track_id": "2w78IVFn0nad1tcG5RHyTx",
+        "spotify_uri": "spotify:track:2w78IVFn0nad1tcG5RHyTx",
+        "spotify_url": "https://open.spotify.com/track/2w78IVFn0nad1tcG5RHyTx",
+        "duration_ms": 343066,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 58,
+      "track": {
+        "position": 58,
+        "title": "Walking Spanish - 2023 Remaster",
+        "artists": "Tom Waits",
+        "spotify_track_id": "1OYstLDx4aCQQV19ZzNmBt",
+        "spotify_uri": "spotify:track:1OYstLDx4aCQQV19ZzNmBt",
+        "spotify_url": "https://open.spotify.com/track/1OYstLDx4aCQQV19ZzNmBt",
+        "duration_ms": 186440,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 59,
+      "track": {
+        "position": 59,
+        "title": "Alice",
+        "artists": "Tom Waits",
+        "spotify_track_id": "6flhPfJHRcQ1jiXojPen9J",
+        "spotify_uri": "spotify:track:6flhPfJHRcQ1jiXojPen9J",
+        "spotify_url": "https://open.spotify.com/track/6flhPfJHRcQ1jiXojPen9J",
+        "duration_ms": 268613,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 60,
+      "track": {
+        "position": 60,
+        "title": "Fuck My Computer",
+        "artists": "Ninajirachi",
+        "spotify_track_id": "5ZbztTcvj6QWWbeYsL4GTa",
+        "spotify_uri": "spotify:track:5ZbztTcvj6QWWbeYsL4GTa",
+        "spotify_url": "https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa",
+        "duration_ms": 190577,
+        "explicit": true,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    },
+    {
+      "playlist": "Ein",
+      "playlist_id": "24qNvIblain0fxZZNqspzw",
+      "position": 61,
+      "track": {
+        "position": 61,
+        "title": "Stranger Than Fiction",
+        "artists": "Moses Boyd",
+        "spotify_track_id": "26b7DkpsVvOSnHgFnHJ4RV",
+        "spotify_uri": "spotify:track:26b7DkpsVvOSnHgFnHJ4RV",
+        "spotify_url": "https://open.spotify.com/track/26b7DkpsVvOSnHgFnHJ4RV",
+        "duration_ms": 294840,
+        "explicit": false,
+        "playable": true,
+        "entityType": "track"
+      },
+      "basic_listige": {
+        "candidate": true,
+        "duration_ok": true,
+        "playable": true,
+        "entity_ok": true,
+        "requiresCurrentPlaylistCheck": true,
+        "unchecked": [
+          "one track per artist in the current 50",
+          "recent-track history",
+          "banned artists",
+          "hourly selection priority"
+        ]
+      },
+      "status": "candidate-only-not-posted"
+    }
+  ]
+}

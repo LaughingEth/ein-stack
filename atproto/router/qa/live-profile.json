@@ -1,0 +1,9 @@
+{
+  "uri": "at://did:plc:6psxoyvfcw25uihmzfmqee3w/app.bsky.actor.profile/self",
+  "cid": "bafyreihokayxjcmb7sbq6bivt7uhoxcn5k5niq53tvdazr4zxyjlzs5s6e",
+  "value": {
+    "$type": "app.bsky.actor.profile",
+    "description": "FAE$ public stream. Reach us: mail@ein.place · public PDS pds.ein.place · Forum: forum.ein.place · DM open.",
+    "displayName": "FAE Firehouse"
+  }
+}

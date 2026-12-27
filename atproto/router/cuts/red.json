@@ -1,0 +1,40 @@
+{
+  "schema": "spotify-playlist-cut/1",
+  "id": "49BKzgX6mxXQaqkTKZ8pET",
+  "title": "Red",
+  "owner": "rlowther22",
+  "source": {
+    "url": "https://open.spotify.com/playlist/49BKzgX6mxXQaqkTKZ8pET",
+    "sha256": "ba9faff60cb206fb76dfa406ed1140bd3cf3e9cd4e1f935881c07a49697db6d1"
+  },
+  "trackCount": 2,
+  "tracks": [
+    {
+      "position": 1,
+      "title": "Walking Spanish - 2023 Remaster",
+      "artists": "Tom Waits",
+      "spotify_track_id": "1OYstLDx4aCQQV19ZzNmBt",
+      "spotify_uri": "spotify:track:1OYstLDx4aCQQV19ZzNmBt",
+      "spotify_url": "https://open.spotify.com/track/1OYstLDx4aCQQV19ZzNmBt",
+      "duration_ms": 186440,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 2,
+      "title": "Stranger Than Fiction",
+      "artists": "Moses Boyd",
+      "spotify_track_id": "26b7DkpsVvOSnHgFnHJ4RV",
+      "spotify_uri": "spotify:track:26b7DkpsVvOSnHgFnHJ4RV",
+      "spotify_url": "https://open.spotify.com/track/26b7DkpsVvOSnHgFnHJ4RV",
+      "duration_ms": 294840,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    }
+  ],
+  "name": "Red",
+  "suppliedUrl": "https://open.spotify.com/playlist/49BKzgX6mxXQaqkTKZ8pET?si=b2b5b25642584b8b",
+  "captureFile": "sources/49BKzgX6mxXQaqkTKZ8pET.html"
+}

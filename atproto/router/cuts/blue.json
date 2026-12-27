@@ -1,0 +1,64 @@
+{
+  "schema": "spotify-playlist-cut/1",
+  "id": "5vhgB7s407RI2WbZ8bSDmP",
+  "title": "Blue",
+  "owner": "rlowther22",
+  "source": {
+    "url": "https://open.spotify.com/playlist/5vhgB7s407RI2WbZ8bSDmP",
+    "sha256": "f382a49c31767515e549b3126dbf3440e845daa2cc24b56447c7d045b3b153f2"
+  },
+  "trackCount": 4,
+  "tracks": [
+    {
+      "position": 1,
+      "title": "Castle - Daniel Avery Remix (2027 Remaster)",
+      "artists": "Das SPEZIAL, Daniel Avery",
+      "spotify_track_id": "6YksCwW9wliv3R3InJtAGO",
+      "spotify_uri": "spotify:track:6YksCwW9wliv3R3InJtAGO",
+      "spotify_url": "https://open.spotify.com/track/6YksCwW9wliv3R3InJtAGO",
+      "duration_ms": 222000,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 2,
+      "title": "harvest sky",
+      "artists": "Oklou, underscores",
+      "spotify_track_id": "3M8bJdRfYj1S5iKZIgwAnH",
+      "spotify_uri": "spotify:track:3M8bJdRfYj1S5iKZIgwAnH",
+      "spotify_url": "https://open.spotify.com/track/3M8bJdRfYj1S5iKZIgwAnH",
+      "duration_ms": 233896,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 3,
+      "title": "2026",
+      "artists": "Ö, Nömak, A. G. Cook",
+      "spotify_track_id": "0H03dWs6Z1RkvDsbmmuDFl",
+      "spotify_uri": "spotify:track:0H03dWs6Z1RkvDsbmmuDFl",
+      "spotify_url": "https://open.spotify.com/track/0H03dWs6Z1RkvDsbmmuDFl",
+      "duration_ms": 296834,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 4,
+      "title": "Fuck My Computer",
+      "artists": "Ninajirachi",
+      "spotify_track_id": "5ZbztTcvj6QWWbeYsL4GTa",
+      "spotify_uri": "spotify:track:5ZbztTcvj6QWWbeYsL4GTa",
+      "spotify_url": "https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa",
+      "duration_ms": 190577,
+      "explicit": true,
+      "playable": true,
+      "entityType": "track"
+    }
+  ],
+  "name": "Blue",
+  "suppliedUrl": "https://open.spotify.com/playlist/5vhgB7s407RI2WbZ8bSDmP?si=4d1cfaa657b2467e",
+  "captureFile": "sources/5vhgB7s407RI2WbZ8bSDmP.html"
+}

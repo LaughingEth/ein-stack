@@ -1,0 +1,50 @@
+{
+  "schema": "atproto-route/1",
+  "source": {
+    "kind": "public-artifact",
+    "url": "https://open.spotify.com/playlist/3R1MlouOEjTtW2c4k5sWcn",
+    "sha256": "77d91c2dd3f44492a375e0315ea22a2bda8809ea40e8bee0d4dbfc6ed50c3f3e"
+  },
+  "target": {
+    "service": "https://pds.ein.place",
+    "repo": "session",
+    "collection": "app.bsky.feed.post",
+    "rkey": "listige-aleph-001"
+  },
+  "record": {
+    "$type": "app.bsky.feed.post",
+    "text": "@listigeplaylists.bsky.social\nhttps://open.spotify.com/track/75wFI2uZqghZV2UjfKXiA0",
+    "createdAt": "2026-12-27T12:48:44Z",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 0,
+          "byteEnd": 29
+        },
+        "features": [
+          {
+            "$type": "app.bsky.richtext.facet#mention",
+            "did": "did:plc:w524f2zdqikl6g7gw2n46hea"
+          }
+        ]
+      },
+      {
+        "index": {
+          "byteStart": 30,
+          "byteEnd": 83
+        },
+        "features": [
+          {
+            "$type": "app.bsky.richtext.facet#link",
+            "uri": "https://open.spotify.com/track/75wFI2uZqghZV2UjfKXiA0"
+          }
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "public": true,
+    "overwrite": false
+  },
+  "planSha256": "c13ea46f039b7fad91686062a2b8512d3f0340ea90a0e925f1eecd7da0592e8e"
+}

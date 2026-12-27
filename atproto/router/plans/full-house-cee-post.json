@@ -1,0 +1,38 @@
+{
+  "schema": "atproto-route/1",
+  "source": {
+    "kind": "public-artifact",
+    "url": "https://pds.ein.place/drop/explore/art/full-house-cee/",
+    "sha256": "19092ad2368a39e449b9038d562f1285601760a4ac707cb2a0cb6a78858ebedc"
+  },
+  "target": {
+    "service": "https://pds.ein.place",
+    "repo": "session",
+    "collection": "app.bsky.feed.post",
+    "rkey": "melos-full-house-cee-001"
+  },
+  "record": {
+    "$type": "app.bsky.feed.post",
+    "text": "A Full House of Chords for cee — eight bars, eight explorers, one playable loop.\nhttps://pds.ein.place/drop/explore/art/full-house-cee/",
+    "createdAt": "2026-12-27T12:48:44Z",
+    "facets": [
+      {
+        "index": {
+          "byteStart": 83,
+          "byteEnd": 137
+        },
+        "features": [
+          {
+            "$type": "app.bsky.richtext.facet#link",
+            "uri": "https://pds.ein.place/drop/explore/art/full-house-cee/"
+          }
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "public": true,
+    "overwrite": false
+  },
+  "planSha256": "61199b47ed3e4c892d7876bafa2c38156b7d1a2d806578c6c187d9746f313c73"
+}

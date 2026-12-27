@@ -1,0 +1,136 @@
+{
+  "schema": "spotify-playlist-cut/1",
+  "id": "3R1MlouOEjTtW2c4k5sWcn",
+  "title": "Aleph",
+  "owner": "rlowther22",
+  "source": {
+    "url": "https://open.spotify.com/playlist/3R1MlouOEjTtW2c4k5sWcn",
+    "sha256": "77d91c2dd3f44492a375e0315ea22a2bda8809ea40e8bee0d4dbfc6ed50c3f3e"
+  },
+  "trackCount": 10,
+  "tracks": [
+    {
+      "position": 1,
+      "title": "You Can Call Me Al",
+      "artists": "Paul Simon",
+      "spotify_track_id": "75wFI2uZqghZV2UjfKXiA0",
+      "spotify_uri": "spotify:track:75wFI2uZqghZV2UjfKXiA0",
+      "spotify_url": "https://open.spotify.com/track/75wFI2uZqghZV2UjfKXiA0",
+      "duration_ms": 280586,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 2,
+      "title": "It Feels Good To Write A Song",
+      "artists": "Vulfmon, Antwaun Stanley, Jacob Jeffries",
+      "spotify_track_id": "7KGSsbQK9CXptKZqOwoJ39",
+      "spotify_uri": "spotify:track:7KGSsbQK9CXptKZqOwoJ39",
+      "spotify_url": "https://open.spotify.com/track/7KGSsbQK9CXptKZqOwoJ39",
+      "duration_ms": 178145,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 3,
+      "title": "1612",
+      "artists": "Vulfpeck",
+      "spotify_track_id": "2h7tTDVfZK8YEAOroBJJ2i",
+      "spotify_uri": "spotify:track:2h7tTDVfZK8YEAOroBJJ2i",
+      "spotify_url": "https://open.spotify.com/track/2h7tTDVfZK8YEAOroBJJ2i",
+      "duration_ms": 199639,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 4,
+      "title": "Pop Goes The World - Re-Record",
+      "artists": "Men Without Hats",
+      "spotify_track_id": "5bO9BtgCnDc27XUM3T4m91",
+      "spotify_uri": "spotify:track:5bO9BtgCnDc27XUM3T4m91",
+      "spotify_url": "https://open.spotify.com/track/5bO9BtgCnDc27XUM3T4m91",
+      "duration_ms": 232624,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 5,
+      "title": "Come On Up To The House",
+      "artists": "Tom Waits",
+      "spotify_track_id": "7zhbOCrOKbncbqKvSwQx9R",
+      "spotify_uri": "spotify:track:7zhbOCrOKbncbqKvSwQx9R",
+      "spotify_url": "https://open.spotify.com/track/7zhbOCrOKbncbqKvSwQx9R",
+      "duration_ms": 276920,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 6,
+      "title": "Step Right Up",
+      "artists": "Tom Waits",
+      "spotify_track_id": "2w78IVFn0nad1tcG5RHyTx",
+      "spotify_uri": "spotify:track:2w78IVFn0nad1tcG5RHyTx",
+      "spotify_url": "https://open.spotify.com/track/2w78IVFn0nad1tcG5RHyTx",
+      "duration_ms": 343066,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 7,
+      "title": "Walking Spanish - 2023 Remaster",
+      "artists": "Tom Waits",
+      "spotify_track_id": "1OYstLDx4aCQQV19ZzNmBt",
+      "spotify_uri": "spotify:track:1OYstLDx4aCQQV19ZzNmBt",
+      "spotify_url": "https://open.spotify.com/track/1OYstLDx4aCQQV19ZzNmBt",
+      "duration_ms": 186440,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 8,
+      "title": "Alice",
+      "artists": "Tom Waits",
+      "spotify_track_id": "6flhPfJHRcQ1jiXojPen9J",
+      "spotify_uri": "spotify:track:6flhPfJHRcQ1jiXojPen9J",
+      "spotify_url": "https://open.spotify.com/track/6flhPfJHRcQ1jiXojPen9J",
+      "duration_ms": 268613,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 9,
+      "title": "2026",
+      "artists": "Ö, Nömak, A. G. Cook",
+      "spotify_track_id": "0H03dWs6Z1RkvDsbmmuDFl",
+      "spotify_uri": "spotify:track:0H03dWs6Z1RkvDsbmmuDFl",
+      "spotify_url": "https://open.spotify.com/track/0H03dWs6Z1RkvDsbmmuDFl",
+      "duration_ms": 296834,
+      "explicit": false,
+      "playable": true,
+      "entityType": "track"
+    },
+    {
+      "position": 10,
+      "title": "Fuck My Computer",
+      "artists": "Ninajirachi",
+      "spotify_track_id": "5ZbztTcvj6QWWbeYsL4GTa",
+      "spotify_uri": "spotify:track:5ZbztTcvj6QWWbeYsL4GTa",
+      "spotify_url": "https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa",
+      "duration_ms": 190577,
+      "explicit": true,
+      "playable": true,
+      "entityType": "track"
+    }
+  ],
+  "name": "Aleph",
+  "suppliedUrl": "https://open.spotify.com/playlist/3R1MlouOEjTtW2c4k5sWcn?si=778b23e864eb419d",
+  "captureFile": "sources/3R1MlouOEjTtW2c4k5sWcn.html"
+}

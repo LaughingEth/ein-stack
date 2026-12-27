@@ -1,0 +1,136 @@
+{
+  "schema": "atproto-router-package/1",
+  "tests": {
+    "router": 9,
+    "spotify": 2,
+    "status": "pass"
+  },
+  "livePublicRead": true,
+  "liveLogin": false,
+  "liveWrites": 0,
+  "listigeSubmissions": 0,
+  "playlistCuts": {
+    "Aleph": 10,
+    "Harvest Sky": 63,
+    "Red": 2,
+    "Blue": 4,
+    "Ein": 61
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5044,
+      "sha256": "83ec159660f936da807bf1dac607552178ab83febf40216fd502899426d6567d"
+    },
+    {
+      "path": "build_cuts.py",
+      "bytes": 2272,
+      "sha256": "964f4e07d00b9a9cfa19c7bb9a246db0a23da9a9b622991db075ae944737245e"
+    },
+    {
+      "path": "cuts/aleph.json",
+      "bytes": 4531,
+      "sha256": "b674c69f81b54640fd5e04f20e6672bd4c6b0c69d9256a38e984163c950ae0c8"
+    },
+    {
+      "path": "cuts/blue.json",
+      "bytes": 2135,
+      "sha256": "e96afa036066315e52afe7f73d1c698b287755a6ca065c73d5b40bb1b79a69d5"
+    },
+    {
+      "path": "cuts/ein.json",
+      "bytes": 25203,
+      "sha256": "63c6ab75186833f076754f87e37742b587bcc1562cc897e55a3e1db8e49bc013"
+    },
+    {
+      "path": "cuts/harvest-sky.json",
+      "bytes": 25958,
+      "sha256": "796a380c0ac10ba163a6e0785419efca192624751a6aba899384ee3b61fbd87d"
+    },
+    {
+      "path": "cuts/red.json",
+      "bytes": 1309,
+      "sha256": "67d0400073e08f988546ff16fb17e0e49878f62c6ef17fdc0b70acf588fdc035"
+    },
+    {
+      "path": "deploy.py",
+      "bytes": 890,
+      "sha256": "c48642227f0257d401406bcf81317670d29973edeb760710d501fb5b52d0c063"
+    },
+    {
+      "path": "listige-candidates.json",
+      "bytes": 135470,
+      "sha256": "85d805455776848396bbdbd0dbe5f945dc880c4121ebd1fb5b16943a12fe85e3"
+    },
+    {
+      "path": "package.py",
+      "bytes": 1181,
+      "sha256": "69dfd3560fd6b408fda51334d68670d035a41c0e1096f4c0f91ebb355e435fab"
+    },
+    {
+      "path": "plans/full-house-cee-post.json",
+      "bytes": 1095,
+      "sha256": "7938f1712723bc21e3df39330bd3572259428cd50c305f487666f9c6bea5d844"
+    },
+    {
+      "path": "plans/listige-aleph-001.json",
+      "bytes": 1297,
+      "sha256": "98b12a59553e6d57849ca553119c597ce5f4aa83e0bb234cff23c16d55606117"
+    },
+    {
+      "path": "qa/live-profile.json",
+      "bytes": 378,
+      "sha256": "6d341b8024e43da3157493f49191a08fa5194fcc11837cbafb69425ed89b914f"
+    },
+    {
+      "path": "router.py",
+      "bytes": 10688,
+      "sha256": "2b9c6a185f9d203e38d61680122bc82ac18fb1d687ff67124cff4f7cb9c6225f"
+    },
+    {
+      "path": "sources/24qNvIblain0fxZZNqspzw.html",
+      "bytes": 99717,
+      "sha256": "200e9ee863467e6e8c112946b85b24f136c7c77c7fd3ac7189fadfa9c56c98d0"
+    },
+    {
+      "path": "sources/2ddrH3fPsiCClCX6tP7wSq.html",
+      "bytes": 102372,
+      "sha256": "28b3b96c0a18529f84f5956cd1266208a7f598249adf0019cba2a0aa3cf30567"
+    },
+    {
+      "path": "sources/3R1MlouOEjTtW2c4k5sWcn.html",
+      "bytes": 25379,
+      "sha256": "77d91c2dd3f44492a375e0315ea22a2bda8809ea40e8bee0d4dbfc6ed50c3f3e"
+    },
+    {
+      "path": "sources/49BKzgX6mxXQaqkTKZ8pET.html",
+      "bytes": 13126,
+      "sha256": "ba9faff60cb206fb76dfa406ed1140bd3cf3e9cd4e1f935881c07a49697db6d1"
+    },
+    {
+      "path": "sources/5vhgB7s407RI2WbZ8bSDmP.html",
+      "bytes": 16843,
+      "sha256": "f382a49c31767515e549b3126dbf3440e845daa2cc24b56447c7d045b3b153f2"
+    },
+    {
+      "path": "sources/index.json",
+      "bytes": 809,
+      "sha256": "f6af42a36339b81c0c18ba514dce421e610797e46eff93308d12a8fc136ef415"
+    },
+    {
+      "path": "spotify_adapter.py",
+      "bytes": 1793,
+      "sha256": "65f3d9121f817c32e8d19697e6fbd26dc9dcce52141a3f9cbb4a34401b34264d"
+    },
+    {
+      "path": "test_router.py",
+      "bytes": 9395,
+      "sha256": "1a99c7d6054e3eca77c9f7e3286d0c0a1dc45605292a16c523378af7572b516f"
+    },
+    {
+      "path": "test_spotify_adapter.py",
+      "bytes": 1729,
+      "sha256": "2563b70362ef53fa57e4362df864e7fe586dc967a7b4bee222a6ed0610d91e52"
+    }
+  ]
+}
