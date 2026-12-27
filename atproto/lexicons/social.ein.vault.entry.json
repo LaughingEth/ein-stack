@@ -1,0 +1,66 @@
+{
+  "lexicon": 1,
+  "id": "social.ein.vault.entry",
+  "description": "Pointer to an encrypted vault record (KeePass KDBX entry). Carries identity and location only — never a secret, never plaintext note text, never key material. The payload lives in the vault or in an EIN-wrapped blob referenced by hash.",
+  "defs": {
+    "main": {
+      "type": "record",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["vaultId", "title", "kind", "contentHash", "updatedAt"],
+        "properties": {
+          "vaultId": {
+            "type": "string",
+            "description": "Stable id of the vault this entry lives in (not a path, not a password)."
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 512,
+            "description": "Entry title in the vault; for notes this is the record path."
+          },
+          "group": {
+            "type": "string",
+            "maxLength": 256
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["secret", "note"],
+            "description": "secret = credential entry; note = markdown record stored as text."
+          },
+          "contentHash": {
+            "type": "string",
+            "description": "sha256 of the entry payload as the holder defines it. Identity, not content."
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "blob": {
+            "type": "string",
+            "description": "Optional reference to an EIN-wrapped blob holding the payload for mesh sync."
+          },
+          "holder": {
+            "type": "string",
+            "format": "did",
+            "description": "DID that controls the vault and may decrypt."
+          },
+          "public": {
+            "type": "boolean",
+            "default": false,
+            "description": "Whether this pointer may be published openly. Default false."
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "datetime"
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 2000,
+            "description": "Non-sensitive annotation. Never a secret or note body."
+          }
+        }
+      }
+    }
+  }
+}
