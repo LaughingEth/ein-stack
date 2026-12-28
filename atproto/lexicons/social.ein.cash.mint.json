@@ -1,24 +1,80 @@
 {
   "lexicon": 1,
   "id": "social.ein.cash.mint",
-  "description": "A cash mint as seen from the open web: where it lives, what unit it issues, who runs it, and how to check it. No keys, no tokens, no balances — a descriptor others can point at. Ecash itself is cryptography and is out of scope for this record.",
+  "description": "A mint as seen from the open web, scoped to the D@ that operates it. Descriptor only: where it lives, what it issues, who is accountable, how to check its books. No keys, no tokens, no balances. Ecash itself is cryptography and stays out of the record.",
   "defs": {
     "main": {
       "type": "record",
       "key": "any",
       "record": {
         "type": "object",
-        "required": ["url", "unit", "operator", "status", "createdAt"],
+        "required": [
+          "url",
+          "unit",
+          "operator",
+          "status",
+          "createdAt"
+        ],
         "properties": {
-          "url": {"type": "string", "format": "uri", "description": "Mint endpoint, e.g. https://mint.example"},
-          "unit": {"type": "string", "description": "Unit of account, e.g. usd, sat, usdc"},
-          "network": {"type": "string", "enum": ["mainnet", "testnet", "regtest", "other"]},
-          "operator": {"type": "string", "format": "did", "description": "DID accountable for the mint"},
-          "status": {"type": "string", "enum": ["announced", "prototype", "live", "closed"], "description": "Honest state; 'announced' is not 'live'"},
-          "keysetHash": {"type": "string", "description": "sha256 of the published keyset document, so a client can detect key rotation. Never the keys themselves."},
-          "auditUrl": {"type": "string", "format": "uri"},
-          "notes": {"type": "string", "maxLength": 512},
-          "createdAt": {"type": "string", "format": "datetime"}
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Mint endpoint, e.g. https://mint.example"
+          },
+          "unit": {
+            "type": "string",
+            "description": "Unit of account, e.g. usd, sat, usdc"
+          },
+          "network": {
+            "type": "string",
+            "enum": [
+              "mainnet",
+              "testnet",
+              "regtest",
+              "other"
+            ]
+          },
+          "operator": {
+            "type": "string",
+            "format": "did",
+            "description": "DID accountable for the mint"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "announced",
+              "prototype",
+              "live",
+              "closed"
+            ],
+            "description": "Honest state; 'announced' is not 'live'"
+          },
+          "keysetHash": {
+            "type": "string",
+            "description": "sha256 of the published keyset document, so a client can detect key rotation. Never the keys themselves."
+          },
+          "auditUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 512
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          },
+          "domain": {
+            "type": "string",
+            "maxLength": 256,
+            "description": "The D@ this mint belongs to. A D@ is a bounded unit with its own owner, ledger and time potential; the mint is that D@'s issuing arm, not the platform's."
+          },
+          "issuanceRegister": {
+            "type": "string",
+            "format": "uri",
+            "description": "Append-only register of what this D@ issued and redeemed. Lets a stranger check the books of one D@ without trusting any other."
+          }
         }
       }
     }
