@@ -1,0 +1,25 @@
+{
+  "lexicon": 1,
+  "id": "social.ein.guard.attest",
+  "description": "A guardian attestation: the output of a local guardian pack run under its own contract. No token, no balance, no issuance — the thing minted is a verdict that others can check. Structurally the same shape as a D@D: a contract running a local pack, differing only in what it emits.",
+  "defs": {
+    "main": {
+      "type": "record",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["pack", "subject", "verdict", "threshold", "signers", "createdAt"],
+        "properties": {
+          "pack": {"type": "string", "description": "Local guardian pack that ran (its own contract, its own members)."},
+          "subject": {"type": "string", "description": "What is being attested: an einh1 hash, a DID, an action id."},
+          "verdict": {"type": "string", "enum": ["approve", "reject", "hold"], "description": "hold is a real verdict — silence is not."},
+          "threshold": {"type": "string", "description": "The rule that was met, e.g. 3-of-5."},
+          "signers": {"type": "array", "items": {"type": "string", "format": "did"}, "maxLength": 32},
+          "evidence": {"type": "array", "items": {"type": "string"}, "description": "Hashes of the artifacts the pack examined."},
+          "noToken": {"type": "boolean", "const": true, "description": "This record certifies that no token, balance or transfer was created."},
+          "createdAt": {"type": "string", "format": "datetime"}
+        }
+      }
+    }
+  }
+}
