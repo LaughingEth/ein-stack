@@ -1,7 +1,7 @@
 {
   "lexicon": 1,
   "id": "social.ein.cash.mint",
-  "description": "A mint as seen from the open web: the D@D (D@$ minting contract) it runs, the D@ it is scoped to, the unit it issues and how to check its books. Descriptor only — no keys, no tokens, no balances. Ecash is cryptography and stays out of the record.",
+  "description": "A mint as seen from the open web: the D@D (D@$ minting contract) and the local D@ pack it runs, the D@ it is scoped to, the unit the end $D@ is denominated in, and how to check its books. Descriptor only — no keys, no tokens, no balances.",
   "defs": {
     "main": {
       "type": "record",
@@ -79,6 +79,10 @@
           "mintContract": {
             "type": "string",
             "description": "The D@D — the D@$ minting contract. It mints the end $D@ (the minted end-state); address on its chain, or an ein:// pin if kept off-chain."
+          },
+          "pack": {
+            "type": "string",
+            "description": "Local D@ pack this D@D runs — the bundle of D@ units whose processing mints the end $D@. Local by design: no global minter."
           }
         }
       }
