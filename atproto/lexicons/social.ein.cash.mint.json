@@ -1,7 +1,7 @@
 {
   "lexicon": 1,
   "id": "social.ein.cash.mint",
-  "description": "A mint as seen from the open web, scoped to the D@ that operates it. Descriptor only: where it lives, what it issues, who is accountable, how to check its books. No keys, no tokens, no balances. Ecash itself is cryptography and stays out of the record.",
+  "description": "A mint as seen from the open web: the D@D (D@$ minting contract) it runs, the D@ it is scoped to, the unit it issues and how to check its books. Descriptor only — no keys, no tokens, no balances. Ecash is cryptography and stays out of the record.",
   "defs": {
     "main": {
       "type": "record",
@@ -13,7 +13,8 @@
           "unit",
           "operator",
           "status",
-          "createdAt"
+          "createdAt",
+          "mintContract"
         ],
         "properties": {
           "url": {
@@ -68,12 +69,16 @@
           "domain": {
             "type": "string",
             "maxLength": 256,
-            "description": "The D@ this mint belongs to. A D@ is a bounded unit with its own owner, ledger and time potential; the mint is that D@'s issuing arm, not the platform's."
+            "description": "The D@ this mint is scoped to. A D@ is a unit; D@$ is its value form; the D@D is the contract that mints it."
           },
           "issuanceRegister": {
             "type": "string",
             "format": "uri",
             "description": "Append-only register of what this D@ issued and redeemed. Lets a stranger check the books of one D@ without trusting any other."
+          },
+          "mintContract": {
+            "type": "string",
+            "description": "The D@D — the D@$ minting contract this mint runs. A D@D is the issuing contract itself: address on its chain, or an ein:// pin for a contract kept off-chain."
           }
         }
       }
