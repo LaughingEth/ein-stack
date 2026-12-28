@@ -1,0 +1,35 @@
+{
+  "lexicon": 1,
+  "id": "social.ein.rail.order",
+  "description": "Pointer to a fiat<->stablecoin order held by an external rail (Peer Pay / Peer ZKP2P). No custody, no card data, no secrets: identity and settlement facts only.",
+  "defs": {
+    "main": {
+      "type": "record",
+      "key": "any",
+      "record": {
+        "type": "object",
+        "required": ["provider", "orderId", "usdc", "rails", "status", "createdAt"],
+        "properties": {
+          "provider": {"type": "string", "enum": ["peer_pay", "peer_zkp2p"]},
+          "orderId": {"type": "string", "maxLength": 128},
+          "usdc": {"type": "string", "description": "Requested USDC amount, 2dp"},
+          "rails": {"type": "array", "items": {"type": "string"}, "maxLength": 12},
+          "status": {"type": "string", "enum": ["CREATED", "PARTIALLY_FULFILLED", "FULFILLED", "CANCELLED"]},
+          "settlement": {
+            "type": "object",
+            "properties": {
+              "chainId": {"type": "integer", "const": 8453},
+              "token": {"type": "string"},
+              "txHash": {"type": "string"}
+            }
+          },
+          "intentHash": {"type": "string", "description": "sha256 of the exact checkout request body"},
+          "checkoutUrl": {"type": "string"},
+          "notes": {"type": "string", "maxLength": 512},
+          "createdAt": {"type": "string", "format": "datetime"},
+          "settledAt": {"type": "string", "format": "datetime"}
+        }
+      }
+    }
+  }
+}
