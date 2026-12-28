@@ -24,7 +24,7 @@
           },
           "unit": {
             "type": "string",
-            "description": "Unit of account, e.g. usd, sat, usdc"
+            "description": "What the end $D@ is denominated in, e.g. usd, sat, usdc"
           },
           "network": {
             "type": "string",
@@ -78,7 +78,7 @@
           },
           "mintContract": {
             "type": "string",
-            "description": "The D@D — the D@$ minting contract this mint runs. A D@D is the issuing contract itself: address on its chain, or an ein:// pin for a contract kept off-chain."
+            "description": "The D@D — the D@$ minting contract. It mints the end $D@ (the minted end-state); address on its chain, or an ein:// pin if kept off-chain."
           }
         }
       }
